@@ -1,0 +1,25 @@
+true_rho,series,primary_P75,primary_P90,primary_R,LR_NWT,LR_R
+0.0,E. coli | Imipenem | Israel,0.0,0.0,0.118,0.002,0.0
+0.0,E. coli | Imipenem | South Africa,0.0,0.0,0.106,0.004,0.002
+0.0,E. coli | Meropenem | Israel,0.0,0.0,0.142,0.004,0.004
+0.0,E. coli | Meropenem | South Africa,0.0,0.0,0.034,0.0,0.0
+0.0,K. pneumoniae | Imipenem | Israel,0.0,0.004,0.082,0.004,0.004
+0.0,K. pneumoniae | Imipenem | South Africa,0.0,0.0,0.152,0.0,0.004
+0.0,K. pneumoniae | Meropenem | Israel,0.0,0.004,0.082,0.004,0.002
+0.0,K. pneumoniae | Meropenem | South Africa,0.0,0.004,0.072,0.004,0.004
+0.005,E. coli | Imipenem | Israel,0.0,0.004,0.17,0.02,0.028
+0.005,E. coli | Imipenem | South Africa,0.0,0.0,0.076,0.028,0.026
+0.005,E. coli | Meropenem | Israel,0.0,0.0,0.136,0.022,0.026
+0.005,E. coli | Meropenem | South Africa,0.0,0.0,0.018,0.01,0.006
+0.005,K. pneumoniae | Imipenem | Israel,0.0,0.024,0.12,0.028,0.03
+0.005,K. pneumoniae | Imipenem | South Africa,0.0,0.004,0.174,0.006,0.028
+0.005,K. pneumoniae | Meropenem | Israel,0.0,0.016,0.14,0.04,0.03
+0.005,K. pneumoniae | Meropenem | South Africa,0.0,0.022,0.178,0.026,0.02
+0.01,E. coli | Imipenem | Israel,0.0,0.006,0.156,0.084,0.086
+0.01,E. coli | Imipenem | South Africa,0.0,0.002,0.062,0.1,0.032
+0.01,E. coli | Meropenem | Israel,0.0,0.0,0.166,0.08,0.082
+0.01,E. coli | Meropenem | South Africa,0.0,0.0,0.01,0.056,0.024
+0.01,K. pneumoniae | Imipenem | Israel,0.0,0.026,0.128,0.058,0.07
+0.01,K. pneumoniae | Imipenem | South Africa,0.002,0.016,0.188,0.084,0.076
+0.01,K. pneumoniae | Meropenem | Israel,0.0,0.034,0.162,0.082,0.082
+0.01,K. pneumoniae | Meropenem | South Africa,0.0,0.042,0.148,0.064,0.102

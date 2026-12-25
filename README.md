@@ -17,12 +17,23 @@ Challenge). ATLAS data (Pfizer) from the Vivli AMR Register, 2012–2023:
 - Robustness: bootstrap of the whole procedure (200 replicates) and a
   96-specification grid of analysis choices.
 
+## Exploratory analysis
+Added after the primary results were known. `exploratory_ecoff.py` tracks % non-wild-type
+(MIC above the EUCAST ECOFF) with a count-based change detector, and estimates false-alarm
+rates for all procedures in simulated series with no trend.
+
 ## Run
 ```bash
 pip install -r requirements.txt
 python run_analysis.py data.csv output figures 200   # ~80 s
 python verify.py data.csv output                     # independent checks
 python reproduce_v1.py data.csv 5                    # earlier draft's method (ruptures default jump=5)
+```
+
+```bash
+python exploratory_ecoff.py data.csv output 200 500  # ~6 min on 12 cores
+python plot_exploratory.py output figures
+python verify_exploratory.py data.csv output
 ```
 
 ## Main outputs
@@ -34,6 +45,8 @@ python reproduce_v1.py data.csv 5                    # earlier draft's method (r
 | `output/bootstrap_procedure_performance.csv` | Bootstrap of the procedure |
 | `output/multiverse_performance.csv` | 96 analysis specifications |
 | `output/retrospective_change_points.csv` | Full-series change points, p, stability |
+| `output/exploratory_performance.csv` | Exploratory: milestones detected by assumed overdispersion |
+| `output/exploratory_false_alarms.csv` | Simulated false-alarm rates, all procedures |
 
 ## Data
 ATLAS is available to registered users of the Vivli AMR Register
