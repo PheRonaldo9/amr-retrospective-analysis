@@ -1,0 +1,14 @@
+{
+ "quantile": "interpolated",
+ "harmonise": true,
+ "pen_c": 2.0,
+ "gate_alpha": 0.05,
+ "events": "milestone",
+ "min_history": 5,
+ "sigma2_floor_log2": 0.25,
+ "n_boot_var": 300,
+ "seed": 20261204,
+ "bootstrap_procedure_reps": 200,
+ "multiverse_specs": 96,
+ "runtime_s": 81
+}

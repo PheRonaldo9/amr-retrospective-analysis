@@ -1,0 +1,13 @@
+combination,definition,year,threshold,prev,rate
+K. pneumoniae | Imipenem | South Africa,milestone,2017,5.0,3.7037037037037037,8.16326530612245
+K. pneumoniae | Imipenem | South Africa,milestone,2019,10.0,9.523809523809524,12.037037037037036
+K. pneumoniae | Imipenem | South Africa,milestone,2020,20.0,12.037037037037036,23.48993288590604
+K. pneumoniae | Imipenem | South Africa,v1,2017,,3.7037037037037037,8.16326530612245
+K. pneumoniae | Imipenem | South Africa,v1,2020,,12.037037037037036,23.48993288590604
+K. pneumoniae | Imipenem | South Africa,v1,2022,,21.428571428571427,32.18390804597701
+K. pneumoniae | Meropenem | South Africa,milestone,2017,5.0,1.3333333333333333,7.831325301204819
+K. pneumoniae | Meropenem | South Africa,milestone,2018,10.0,7.831325301204819,10.714285714285714
+K. pneumoniae | Meropenem | South Africa,milestone,2021,20.0,19.463087248322147,23.214285714285715
+K. pneumoniae | Meropenem | South Africa,v1,2017,,1.3333333333333333,7.831325301204819
+K. pneumoniae | Meropenem | South Africa,v1,2021,,19.463087248322147,23.214285714285715
+K. pneumoniae | Meropenem | South Africa,v1,2022,,23.214285714285715,40.229885057471265
