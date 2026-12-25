@@ -71,6 +71,7 @@ Counts are taken before any MIC distributions are downloaded. If the count repor
 3. **Check the script.** Run on the South Africa and Israel data with years fixed to 2012–2023, it must reproduce the paper's results exactly: the primary performance tables and the exploratory Table 7.
    *Done 25 December 2026* (`python3 validation/validate_external.py check data.csv <dir>`): all 8 development series were rebuilt identically. With the paper's random-number streams, every alarm, p-value and count matched for methods A–D. With the per-series streams used for validation, every alarm and count matched; only simulated p-values differed. The script was also run end to end on made-up data in the ATLAS format.
 4. **Freeze.** Commit the plan and script, tag the commit `external-validation-v1`, and record the commit hash here. Pushing the tag to GitHub gives a public timestamp.
+   *Done 25 December 2026:* commit `a7c5c9b732a3108df73e5768f01b5c04365d8de9`, tag `external-validation-v1`, pushed to GitHub the same day. The validation run uses the files as they are in that commit; this note was added afterwards.
 5. **Collect counts:** download isolate counts, apply the rules in section 4, and save the list of included series.
 6. **Collect MIC data:** download MIC distributions for the included series only. Save the files unchanged in `validation/raw/`, with download dates and SHA-256 checksums.
 7. **Run the frozen script once,** and report all results.
