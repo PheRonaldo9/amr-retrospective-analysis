@@ -61,3 +61,7 @@ after the events. `reproduce_v1.py` reproduces the earlier draft's method.
 
 ## License
 MIT (see `LICENSE`).
+
+## External validation (planned, not yet run)
+`validation/External_validation_plan.md` sets out a test of the methods on ATLAS countries other than South Africa and Israel. `validation/validate_external.py` carries it out:
+`select` chooses series from isolate counts, `run` analyses downloaded MIC distributions, and `check` confirms the script reproduces the paper's results on the development data.
