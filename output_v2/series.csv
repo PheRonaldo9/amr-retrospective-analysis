@@ -1,0 +1,861 @@
+country,species,drug,tier,method,years,neg_years,tn,fp
+Argentina,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Argentina,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Argentina,Escherichia coli,Imipenem,1,R,12,5,4,1
+Argentina,Escherichia coli,Imipenem,1,NWT_LR,12,5,4,1
+Argentina,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Argentina,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Argentina,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Argentina,Escherichia coli,Meropenem,1,R,12,5,5,0
+Argentina,Escherichia coli,Meropenem,1,NWT_LR,12,5,4,1
+Argentina,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Argentina,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Australia,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Australia,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Australia,Escherichia coli,Imipenem,1,R,12,5,4,1
+Australia,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Australia,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Australia,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Australia,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Australia,Escherichia coli,Meropenem,1,R,12,5,5,0
+Australia,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Australia,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Australia,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Australia,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+Australia,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+Australia,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+Australia,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+Australia,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+Australia,Klebsiella pneumoniae,Meropenem,1,P90,12,5,5,0
+Australia,Klebsiella pneumoniae,Meropenem,1,R,12,5,5,0
+Australia,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,5,0
+Australia,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,5,0
+Belgium,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Belgium,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Belgium,Escherichia coli,Imipenem,1,R,12,5,5,0
+Belgium,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Belgium,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Belgium,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Belgium,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Belgium,Escherichia coli,Meropenem,1,R,12,5,5,0
+Belgium,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Belgium,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+Belgium,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+Belgium,Klebsiella pneumoniae,Meropenem,1,P90,12,5,5,0
+Belgium,Klebsiella pneumoniae,Meropenem,1,R,12,5,5,0
+Belgium,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,4,1
+Belgium,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,5,0
+Brazil,Escherichia coli,Imipenem,1,P75,11,4,4,0
+Brazil,Escherichia coli,Imipenem,1,P90,11,4,3,1
+Brazil,Escherichia coli,Imipenem,1,R,11,4,4,0
+Brazil,Escherichia coli,Imipenem,1,NWT_LR,11,4,4,0
+Brazil,Escherichia coli,Imipenem,1,R_LR,11,4,4,0
+Brazil,Escherichia coli,Meropenem,1,P75,11,4,4,0
+Brazil,Escherichia coli,Meropenem,1,P90,11,4,4,0
+Brazil,Escherichia coli,Meropenem,1,R,11,4,4,0
+Brazil,Escherichia coli,Meropenem,1,NWT_LR,11,4,4,0
+Brazil,Escherichia coli,Meropenem,1,R_LR,11,4,4,0
+Brazil,Klebsiella pneumoniae,Imipenem,1,P75,11,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,1,P90,11,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,1,R,11,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,1,NWT_LR,11,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,1,R_LR,11,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,1,P75,11,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,1,P90,11,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,1,R,11,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,1,NWT_LR,11,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,1,R_LR,11,0,0,0
+Canada,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Canada,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Canada,Escherichia coli,Imipenem,2,R,6,0,0,0
+Canada,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Canada,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Canada,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Canada,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Canada,Escherichia coli,Meropenem,2,R,6,0,0,0
+Canada,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Canada,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Canada,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Canada,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Canada,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Canada,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Canada,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Canada,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Canada,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Canada,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Canada,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Canada,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Chile,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Chile,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Chile,Escherichia coli,Imipenem,1,R,12,5,5,0
+Chile,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Chile,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Chile,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Chile,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Chile,Escherichia coli,Meropenem,1,R,12,5,5,0
+Chile,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Chile,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Chile,Klebsiella pneumoniae,Imipenem,1,P75,12,2,2,0
+Chile,Klebsiella pneumoniae,Imipenem,1,P90,12,2,2,0
+Chile,Klebsiella pneumoniae,Imipenem,1,R,12,2,2,0
+Chile,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,2,2,0
+Chile,Klebsiella pneumoniae,Imipenem,1,R_LR,12,2,2,0
+Chile,Klebsiella pneumoniae,Meropenem,1,P75,12,2,2,0
+Chile,Klebsiella pneumoniae,Meropenem,1,P90,12,2,2,0
+Chile,Klebsiella pneumoniae,Meropenem,1,R,12,2,2,0
+Chile,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,2,2,0
+Chile,Klebsiella pneumoniae,Meropenem,1,R_LR,12,2,2,0
+China,Escherichia coli,Imipenem,1,P75,12,5,5,0
+China,Escherichia coli,Imipenem,1,P90,12,5,5,0
+China,Escherichia coli,Imipenem,1,R,12,5,4,1
+China,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+China,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+China,Escherichia coli,Meropenem,1,P75,12,5,5,0
+China,Escherichia coli,Meropenem,1,P90,12,5,5,0
+China,Escherichia coli,Meropenem,1,R,12,5,4,1
+China,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+China,Escherichia coli,Meropenem,1,R_LR,12,5,4,1
+China,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+China,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+China,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+China,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+China,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+China,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+China,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+China,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+China,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+China,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Colombia,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Colombia,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Colombia,Escherichia coli,Imipenem,1,R,12,5,5,0
+Colombia,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Colombia,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Colombia,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Colombia,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Colombia,Escherichia coli,Meropenem,1,R,12,5,5,0
+Colombia,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Colombia,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Colombia,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+Colombia,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+Colombia,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+Colombia,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+Colombia,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+Colombia,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Croatia,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Croatia,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Croatia,Escherichia coli,Imipenem,2,R,6,0,0,0
+Croatia,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Croatia,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Croatia,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Croatia,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Croatia,Escherichia coli,Meropenem,2,R,6,0,0,0
+Croatia,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Croatia,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Croatia,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Croatia,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Croatia,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Croatia,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Croatia,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Croatia,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Croatia,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Croatia,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Croatia,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Croatia,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Czech Republic,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Czech Republic,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Czech Republic,Escherichia coli,Imipenem,1,R,12,5,5,0
+Czech Republic,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Czech Republic,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Czech Republic,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Czech Republic,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Czech Republic,Escherichia coli,Meropenem,1,R,12,5,5,0
+Czech Republic,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Czech Republic,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,1,P90,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,1,R,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,5,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,5,0
+Denmark,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Denmark,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Denmark,Escherichia coli,Imipenem,2,R,6,0,0,0
+Denmark,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Denmark,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Denmark,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Denmark,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Denmark,Escherichia coli,Meropenem,2,R,6,0,0,0
+Denmark,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Denmark,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+France,Escherichia coli,Imipenem,1,P75,12,5,5,0
+France,Escherichia coli,Imipenem,1,P90,12,5,5,0
+France,Escherichia coli,Imipenem,1,R,12,5,5,0
+France,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+France,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+France,Escherichia coli,Meropenem,1,P75,12,5,5,0
+France,Escherichia coli,Meropenem,1,P90,12,5,5,0
+France,Escherichia coli,Meropenem,1,R,12,5,5,0
+France,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+France,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+France,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+France,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+France,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+France,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+France,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+France,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+France,Klebsiella pneumoniae,Meropenem,1,P90,12,5,5,0
+France,Klebsiella pneumoniae,Meropenem,1,R,12,5,5,0
+France,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,5,0
+France,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,5,0
+Germany,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Germany,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Germany,Escherichia coli,Imipenem,1,R,12,5,4,1
+Germany,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Germany,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Germany,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Germany,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Germany,Escherichia coli,Meropenem,1,R,12,5,4,1
+Germany,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Germany,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Germany,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Germany,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+Germany,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+Germany,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+Germany,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+Germany,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+Germany,Klebsiella pneumoniae,Meropenem,1,P90,12,5,5,0
+Germany,Klebsiella pneumoniae,Meropenem,1,R,12,5,4,1
+Germany,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,5,0
+Germany,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,5,0
+Greece,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Greece,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Greece,Escherichia coli,Imipenem,1,R,12,5,5,0
+Greece,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Greece,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Greece,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Greece,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Greece,Escherichia coli,Meropenem,1,R,12,5,5,0
+Greece,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Greece,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Greece,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Guatemala,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Guatemala,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Guatemala,Escherichia coli,Imipenem,2,R,6,0,0,0
+Guatemala,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Guatemala,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Guatemala,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Guatemala,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Guatemala,Escherichia coli,Meropenem,2,R,6,0,0,0
+Guatemala,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Guatemala,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Guatemala,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Hungary,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Hungary,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Hungary,Escherichia coli,Imipenem,1,R,12,5,5,0
+Hungary,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Hungary,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Hungary,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Hungary,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Hungary,Escherichia coli,Meropenem,1,R,12,5,5,0
+Hungary,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Hungary,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Hungary,Klebsiella pneumoniae,Imipenem,1,P75,12,2,2,0
+Hungary,Klebsiella pneumoniae,Imipenem,1,P90,12,2,1,1
+Hungary,Klebsiella pneumoniae,Imipenem,1,R,12,2,1,1
+Hungary,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,2,1,1
+Hungary,Klebsiella pneumoniae,Imipenem,1,R_LR,12,2,1,1
+Hungary,Klebsiella pneumoniae,Meropenem,1,P75,12,2,2,0
+Hungary,Klebsiella pneumoniae,Meropenem,1,P90,12,2,1,1
+Hungary,Klebsiella pneumoniae,Meropenem,1,R,12,2,1,1
+Hungary,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,2,1,1
+Hungary,Klebsiella pneumoniae,Meropenem,1,R_LR,12,2,1,1
+India,Escherichia coli,Imipenem,2,P75,6,0,0,0
+India,Escherichia coli,Imipenem,2,P90,6,0,0,0
+India,Escherichia coli,Imipenem,2,R,6,0,0,0
+India,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+India,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+India,Escherichia coli,Meropenem,2,P75,6,0,0,0
+India,Escherichia coli,Meropenem,2,P90,6,0,0,0
+India,Escherichia coli,Meropenem,2,R,6,0,0,0
+India,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+India,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+India,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+India,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+India,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+India,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+India,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+India,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+India,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+India,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+India,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+India,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Ireland,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Ireland,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Ireland,Escherichia coli,Imipenem,2,R,6,0,0,0
+Ireland,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Ireland,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Ireland,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Ireland,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Ireland,Escherichia coli,Meropenem,2,R,6,0,0,0
+Ireland,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Ireland,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Ireland,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Ireland,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Ireland,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Ireland,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Ireland,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Ireland,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Ireland,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Ireland,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Ireland,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Ireland,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Israel,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Israel,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Israel,Escherichia coli,Imipenem,1,R,12,5,5,0
+Israel,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Israel,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Israel,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Israel,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Israel,Escherichia coli,Meropenem,1,R,12,5,5,0
+Israel,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Israel,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Israel,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Israel,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+Israel,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+Israel,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+Israel,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+Israel,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+Israel,Klebsiella pneumoniae,Meropenem,1,P90,12,5,5,0
+Israel,Klebsiella pneumoniae,Meropenem,1,R,12,5,5,0
+Israel,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,5,0
+Israel,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,5,0
+Italy,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Italy,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Italy,Escherichia coli,Imipenem,1,R,12,5,5,0
+Italy,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Italy,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Italy,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Italy,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Italy,Escherichia coli,Meropenem,1,R,12,5,5,0
+Italy,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Italy,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Italy,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Japan,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Japan,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Japan,Escherichia coli,Imipenem,1,R,12,5,5,0
+Japan,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Japan,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Japan,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Japan,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Japan,Escherichia coli,Meropenem,1,R,12,5,5,0
+Japan,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Japan,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Japan,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Japan,Klebsiella pneumoniae,Imipenem,1,P90,12,5,5,0
+Japan,Klebsiella pneumoniae,Imipenem,1,R,12,5,5,0
+Japan,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,5,0
+Japan,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,5,0
+Japan,Klebsiella pneumoniae,Meropenem,1,P75,12,4,4,0
+Japan,Klebsiella pneumoniae,Meropenem,1,P90,12,4,4,0
+Japan,Klebsiella pneumoniae,Meropenem,1,R,12,4,4,0
+Japan,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,4,4,0
+Japan,Klebsiella pneumoniae,Meropenem,1,R_LR,12,4,4,0
+Kuwait,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Kuwait,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Kuwait,Escherichia coli,Imipenem,1,R,12,5,5,0
+Kuwait,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Kuwait,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Kuwait,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Kuwait,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Kuwait,Escherichia coli,Meropenem,1,R,12,5,5,0
+Kuwait,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Kuwait,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Kuwait,Klebsiella pneumoniae,Imipenem,1,P75,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,1,P90,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,1,R,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,1,NWT_LR,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,1,R_LR,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,1,P75,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,1,P90,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,1,R,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,1,NWT_LR,11,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,1,R_LR,11,0,0,0
+Lithuania,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Lithuania,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Lithuania,Escherichia coli,Imipenem,2,R,6,0,0,0
+Lithuania,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Lithuania,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Lithuania,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Lithuania,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Lithuania,Escherichia coli,Meropenem,2,R,6,0,0,0
+Lithuania,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Lithuania,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Lithuania,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Malaysia,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Malaysia,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Malaysia,Escherichia coli,Imipenem,2,R,6,0,0,0
+Malaysia,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Malaysia,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Malaysia,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Malaysia,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Malaysia,Escherichia coli,Meropenem,2,R,6,0,0,0
+Malaysia,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Malaysia,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Malaysia,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Mexico,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Mexico,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Mexico,Escherichia coli,Imipenem,1,R,12,5,4,1
+Mexico,Escherichia coli,Imipenem,1,NWT_LR,12,5,4,1
+Mexico,Escherichia coli,Imipenem,1,R_LR,12,5,4,1
+Mexico,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Mexico,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Mexico,Escherichia coli,Meropenem,1,R,12,5,4,1
+Mexico,Escherichia coli,Meropenem,1,NWT_LR,12,5,4,1
+Mexico,Escherichia coli,Meropenem,1,R_LR,12,5,4,1
+Mexico,Klebsiella pneumoniae,Imipenem,1,P75,12,2,2,0
+Mexico,Klebsiella pneumoniae,Imipenem,1,P90,12,2,1,1
+Mexico,Klebsiella pneumoniae,Imipenem,1,R,12,2,1,1
+Mexico,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,2,1,1
+Mexico,Klebsiella pneumoniae,Imipenem,1,R_LR,12,2,1,1
+Mexico,Klebsiella pneumoniae,Meropenem,1,P75,12,2,2,0
+Mexico,Klebsiella pneumoniae,Meropenem,1,P90,12,2,1,1
+Mexico,Klebsiella pneumoniae,Meropenem,1,R,12,2,2,0
+Mexico,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,2,1,1
+Mexico,Klebsiella pneumoniae,Meropenem,1,R_LR,12,2,1,1
+Morocco,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Morocco,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Morocco,Escherichia coli,Imipenem,2,R,6,0,0,0
+Morocco,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Morocco,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Morocco,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Morocco,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Morocco,Escherichia coli,Meropenem,2,R,6,0,0,0
+Morocco,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Morocco,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Morocco,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Morocco,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Morocco,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Morocco,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Morocco,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Morocco,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Morocco,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Morocco,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Morocco,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Morocco,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Netherlands,Escherichia coli,Imipenem,1,P75,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,1,P90,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,1,R,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,1,NWT_LR,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,1,R_LR,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,1,P75,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,1,P90,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,1,R,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,1,NWT_LR,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,1,R_LR,10,3,3,0
+Nigeria,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Nigeria,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Nigeria,Escherichia coli,Imipenem,2,R,6,0,0,0
+Nigeria,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Nigeria,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Nigeria,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Nigeria,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Nigeria,Escherichia coli,Meropenem,2,R,6,0,0,0
+Nigeria,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Nigeria,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Nigeria,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Panama,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Panama,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Panama,Escherichia coli,Imipenem,2,R,6,0,0,0
+Panama,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Panama,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Panama,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Panama,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Panama,Escherichia coli,Meropenem,2,R,6,0,0,0
+Panama,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Panama,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Panama,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Panama,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Panama,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Panama,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Panama,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Panama,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Panama,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Panama,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Panama,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Panama,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Philippines,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Philippines,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Philippines,Escherichia coli,Imipenem,1,R,12,5,4,1
+Philippines,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Philippines,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Philippines,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Philippines,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Philippines,Escherichia coli,Meropenem,1,R,12,5,5,0
+Philippines,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Philippines,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Philippines,Klebsiella pneumoniae,Imipenem,1,P75,12,4,4,0
+Philippines,Klebsiella pneumoniae,Imipenem,1,P90,12,4,4,0
+Philippines,Klebsiella pneumoniae,Imipenem,1,R,12,4,3,1
+Philippines,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,4,4,0
+Philippines,Klebsiella pneumoniae,Imipenem,1,R_LR,12,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,1,P75,12,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,1,P90,12,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,1,R,12,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,1,R_LR,12,4,4,0
+Poland,Escherichia coli,Imipenem,1,P75,11,4,4,0
+Poland,Escherichia coli,Imipenem,1,P90,11,4,4,0
+Poland,Escherichia coli,Imipenem,1,R,11,4,4,0
+Poland,Escherichia coli,Imipenem,1,NWT_LR,11,4,4,0
+Poland,Escherichia coli,Imipenem,1,R_LR,11,4,4,0
+Poland,Escherichia coli,Meropenem,1,P75,11,4,4,0
+Poland,Escherichia coli,Meropenem,1,P90,11,4,4,0
+Poland,Escherichia coli,Meropenem,1,R,11,4,4,0
+Poland,Escherichia coli,Meropenem,1,NWT_LR,11,4,4,0
+Poland,Escherichia coli,Meropenem,1,R_LR,11,4,4,0
+Poland,Klebsiella pneumoniae,Imipenem,1,P75,11,1,1,0
+Poland,Klebsiella pneumoniae,Imipenem,1,P90,11,1,1,0
+Poland,Klebsiella pneumoniae,Imipenem,1,R,11,1,1,0
+Poland,Klebsiella pneumoniae,Imipenem,1,NWT_LR,11,1,0,1
+Poland,Klebsiella pneumoniae,Imipenem,1,R_LR,11,1,0,1
+Poland,Klebsiella pneumoniae,Meropenem,1,P75,11,2,2,0
+Poland,Klebsiella pneumoniae,Meropenem,1,P90,11,2,1,1
+Poland,Klebsiella pneumoniae,Meropenem,1,R,11,2,1,1
+Poland,Klebsiella pneumoniae,Meropenem,1,NWT_LR,11,2,1,1
+Poland,Klebsiella pneumoniae,Meropenem,1,R_LR,11,2,1,1
+Portugal,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Portugal,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Portugal,Escherichia coli,Imipenem,1,R,12,5,5,0
+Portugal,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Portugal,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Portugal,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Portugal,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Portugal,Escherichia coli,Meropenem,1,R,12,5,5,0
+Portugal,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Portugal,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Portugal,Klebsiella pneumoniae,Imipenem,1,P75,12,2,2,0
+Portugal,Klebsiella pneumoniae,Imipenem,1,P90,12,2,2,0
+Portugal,Klebsiella pneumoniae,Imipenem,1,R,12,2,2,0
+Portugal,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,2,2,0
+Portugal,Klebsiella pneumoniae,Imipenem,1,R_LR,12,2,2,0
+Portugal,Klebsiella pneumoniae,Meropenem,1,P75,12,2,2,0
+Portugal,Klebsiella pneumoniae,Meropenem,1,P90,12,2,2,0
+Portugal,Klebsiella pneumoniae,Meropenem,1,R,12,2,2,0
+Portugal,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,2,2,0
+Portugal,Klebsiella pneumoniae,Meropenem,1,R_LR,12,2,2,0
+Romania,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Romania,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Romania,Escherichia coli,Imipenem,2,R,6,0,0,0
+Romania,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Romania,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Romania,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Romania,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Romania,Escherichia coli,Meropenem,2,R,6,0,0,0
+Romania,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Romania,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Romania,Klebsiella pneumoniae,Imipenem,2,P75,7,0,0,0
+Romania,Klebsiella pneumoniae,Imipenem,2,P90,7,0,0,0
+Romania,Klebsiella pneumoniae,Imipenem,2,R,7,0,0,0
+Romania,Klebsiella pneumoniae,Imipenem,2,NWT_LR,7,0,0,0
+Romania,Klebsiella pneumoniae,Imipenem,2,R_LR,7,0,0,0
+Romania,Klebsiella pneumoniae,Meropenem,2,P75,7,0,0,0
+Romania,Klebsiella pneumoniae,Meropenem,2,P90,7,0,0,0
+Romania,Klebsiella pneumoniae,Meropenem,2,R,7,0,0,0
+Romania,Klebsiella pneumoniae,Meropenem,2,NWT_LR,7,0,0,0
+Romania,Klebsiella pneumoniae,Meropenem,2,R_LR,7,0,0,0
+Russia,Escherichia coli,Imipenem,2,P75,8,1,1,0
+Russia,Escherichia coli,Imipenem,2,P90,8,1,1,0
+Russia,Escherichia coli,Imipenem,2,R,8,1,1,0
+Russia,Escherichia coli,Imipenem,2,NWT_LR,8,1,1,0
+Russia,Escherichia coli,Imipenem,2,R_LR,8,1,1,0
+Russia,Escherichia coli,Meropenem,2,P75,8,1,1,0
+Russia,Escherichia coli,Meropenem,2,P90,8,1,1,0
+Russia,Escherichia coli,Meropenem,2,R,8,1,1,0
+Russia,Escherichia coli,Meropenem,2,NWT_LR,8,1,1,0
+Russia,Escherichia coli,Meropenem,2,R_LR,8,1,1,0
+Russia,Klebsiella pneumoniae,Imipenem,2,P75,8,0,0,0
+Russia,Klebsiella pneumoniae,Imipenem,2,P90,8,0,0,0
+Russia,Klebsiella pneumoniae,Imipenem,2,R,8,0,0,0
+Russia,Klebsiella pneumoniae,Imipenem,2,NWT_LR,8,0,0,0
+Russia,Klebsiella pneumoniae,Imipenem,2,R_LR,8,0,0,0
+Russia,Klebsiella pneumoniae,Meropenem,2,P75,8,0,0,0
+Russia,Klebsiella pneumoniae,Meropenem,2,P90,8,0,0,0
+Russia,Klebsiella pneumoniae,Meropenem,2,R,8,0,0,0
+Russia,Klebsiella pneumoniae,Meropenem,2,NWT_LR,8,0,0,0
+Russia,Klebsiella pneumoniae,Meropenem,2,R_LR,8,0,0,0
+South Africa,Escherichia coli,Imipenem,1,P75,12,5,5,0
+South Africa,Escherichia coli,Imipenem,1,P90,12,5,5,0
+South Africa,Escherichia coli,Imipenem,1,R,12,5,5,0
+South Africa,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+South Africa,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+South Africa,Escherichia coli,Meropenem,1,P75,12,5,5,0
+South Africa,Escherichia coli,Meropenem,1,P90,12,5,5,0
+South Africa,Escherichia coli,Meropenem,1,R,12,5,5,0
+South Africa,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+South Africa,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+South Africa,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+South Africa,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+South Africa,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+South Africa,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+South Africa,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+South Africa,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+South Africa,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+South Africa,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+South Africa,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+South Africa,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+South Korea,Escherichia coli,Imipenem,1,P75,12,5,5,0
+South Korea,Escherichia coli,Imipenem,1,P90,12,5,5,0
+South Korea,Escherichia coli,Imipenem,1,R,12,5,5,0
+South Korea,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+South Korea,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+South Korea,Escherichia coli,Meropenem,1,P75,12,5,5,0
+South Korea,Escherichia coli,Meropenem,1,P90,12,5,5,0
+South Korea,Escherichia coli,Meropenem,1,R,12,5,5,0
+South Korea,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+South Korea,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+South Korea,Klebsiella pneumoniae,Imipenem,1,P75,12,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,1,P90,12,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,1,R,12,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,1,R_LR,12,4,4,0
+South Korea,Klebsiella pneumoniae,Meropenem,1,P75,12,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,1,P90,12,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,1,R,12,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,1,R_LR,12,3,2,1
+Spain,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Spain,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Spain,Escherichia coli,Imipenem,1,R,12,5,5,0
+Spain,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Spain,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Spain,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Spain,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Spain,Escherichia coli,Meropenem,1,R,12,5,5,0
+Spain,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Spain,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Spain,Klebsiella pneumoniae,Imipenem,1,P75,12,5,5,0
+Spain,Klebsiella pneumoniae,Imipenem,1,P90,12,5,4,1
+Spain,Klebsiella pneumoniae,Imipenem,1,R,12,5,4,1
+Spain,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,5,4,1
+Spain,Klebsiella pneumoniae,Imipenem,1,R_LR,12,5,4,1
+Spain,Klebsiella pneumoniae,Meropenem,1,P75,12,5,5,0
+Spain,Klebsiella pneumoniae,Meropenem,1,P90,12,5,4,1
+Spain,Klebsiella pneumoniae,Meropenem,1,R,12,5,4,1
+Spain,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,5,4,1
+Spain,Klebsiella pneumoniae,Meropenem,1,R_LR,12,5,4,1
+Switzerland,Escherichia coli,Imipenem,2,P75,6,0,0,0
+Switzerland,Escherichia coli,Imipenem,2,P90,6,0,0,0
+Switzerland,Escherichia coli,Imipenem,2,R,6,0,0,0
+Switzerland,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+Switzerland,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+Switzerland,Escherichia coli,Meropenem,2,P75,6,0,0,0
+Switzerland,Escherichia coli,Meropenem,2,P90,6,0,0,0
+Switzerland,Escherichia coli,Meropenem,2,R,6,0,0,0
+Switzerland,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+Switzerland,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+Taiwan,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Taiwan,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Taiwan,Escherichia coli,Imipenem,1,R,12,5,5,0
+Taiwan,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Taiwan,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Taiwan,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Taiwan,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Taiwan,Escherichia coli,Meropenem,1,R,12,5,5,0
+Taiwan,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Taiwan,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Taiwan,Klebsiella pneumoniae,Imipenem,1,P75,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Imipenem,1,P90,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Imipenem,1,R,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,2,1,1
+Taiwan,Klebsiella pneumoniae,Imipenem,1,R_LR,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,1,P75,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,1,P90,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,1,R,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,1,R_LR,12,2,1,1
+Thailand,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Thailand,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Thailand,Escherichia coli,Imipenem,1,R,12,5,5,0
+Thailand,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Thailand,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Thailand,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Thailand,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Thailand,Escherichia coli,Meropenem,1,R,12,5,5,0
+Thailand,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Thailand,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Thailand,Klebsiella pneumoniae,Imipenem,1,P75,12,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,1,P90,12,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,1,R,12,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,1,R_LR,12,1,1,0
+Thailand,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+Thailand,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+Thailand,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+Thailand,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+Thailand,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Turkey,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Turkey,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Turkey,Escherichia coli,Imipenem,1,R,12,5,5,0
+Turkey,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Turkey,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Turkey,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Turkey,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Turkey,Escherichia coli,Meropenem,1,R,12,5,5,0
+Turkey,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Turkey,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Turkey,Klebsiella pneumoniae,Imipenem,1,P75,12,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,1,P90,12,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,1,R,12,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,1,R_LR,12,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,1,P75,12,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,1,P90,12,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,1,R,12,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,1,R_LR,12,0,0,0
+Ukraine,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+Ukraine,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+United Kingdom,Escherichia coli,Imipenem,1,P75,12,5,5,0
+United Kingdom,Escherichia coli,Imipenem,1,P90,12,5,5,0
+United Kingdom,Escherichia coli,Imipenem,1,R,12,5,5,0
+United Kingdom,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+United Kingdom,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+United Kingdom,Escherichia coli,Meropenem,1,P75,12,5,5,0
+United Kingdom,Escherichia coli,Meropenem,1,P90,12,5,5,0
+United Kingdom,Escherichia coli,Meropenem,1,R,12,5,4,1
+United Kingdom,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+United Kingdom,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,P75,11,3,3,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,P90,11,3,3,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,R,11,3,2,1
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,NWT_LR,11,3,3,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,R_LR,11,3,3,0
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,P75,11,3,3,0
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,P90,11,3,3,0
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,R,11,3,2,1
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,NWT_LR,11,3,2,1
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,R_LR,11,3,2,1
+United States,Escherichia coli,Imipenem,2,P75,6,0,0,0
+United States,Escherichia coli,Imipenem,2,P90,6,0,0,0
+United States,Escherichia coli,Imipenem,2,R,6,0,0,0
+United States,Escherichia coli,Imipenem,2,NWT_LR,6,0,0,0
+United States,Escherichia coli,Imipenem,2,R_LR,6,0,0,0
+United States,Escherichia coli,Meropenem,2,P75,6,0,0,0
+United States,Escherichia coli,Meropenem,2,P90,6,0,0,0
+United States,Escherichia coli,Meropenem,2,R,6,0,0,0
+United States,Escherichia coli,Meropenem,2,NWT_LR,6,0,0,0
+United States,Escherichia coli,Meropenem,2,R_LR,6,0,0,0
+United States,Klebsiella pneumoniae,Imipenem,2,P75,6,0,0,0
+United States,Klebsiella pneumoniae,Imipenem,2,P90,6,0,0,0
+United States,Klebsiella pneumoniae,Imipenem,2,R,6,0,0,0
+United States,Klebsiella pneumoniae,Imipenem,2,NWT_LR,6,0,0,0
+United States,Klebsiella pneumoniae,Imipenem,2,R_LR,6,0,0,0
+United States,Klebsiella pneumoniae,Meropenem,2,P75,6,0,0,0
+United States,Klebsiella pneumoniae,Meropenem,2,P90,6,0,0,0
+United States,Klebsiella pneumoniae,Meropenem,2,R,6,0,0,0
+United States,Klebsiella pneumoniae,Meropenem,2,NWT_LR,6,0,0,0
+United States,Klebsiella pneumoniae,Meropenem,2,R_LR,6,0,0,0
+Venezuela,Escherichia coli,Imipenem,1,P75,12,5,5,0
+Venezuela,Escherichia coli,Imipenem,1,P90,12,5,5,0
+Venezuela,Escherichia coli,Imipenem,1,R,12,5,5,0
+Venezuela,Escherichia coli,Imipenem,1,NWT_LR,12,5,5,0
+Venezuela,Escherichia coli,Imipenem,1,R_LR,12,5,5,0
+Venezuela,Escherichia coli,Meropenem,1,P75,12,5,5,0
+Venezuela,Escherichia coli,Meropenem,1,P90,12,5,5,0
+Venezuela,Escherichia coli,Meropenem,1,R,12,5,5,0
+Venezuela,Escherichia coli,Meropenem,1,NWT_LR,12,5,5,0
+Venezuela,Escherichia coli,Meropenem,1,R_LR,12,5,5,0
+Venezuela,Klebsiella pneumoniae,Imipenem,1,P75,12,2,2,0
+Venezuela,Klebsiella pneumoniae,Imipenem,1,P90,12,2,1,1
+Venezuela,Klebsiella pneumoniae,Imipenem,1,R,12,2,1,1
+Venezuela,Klebsiella pneumoniae,Imipenem,1,NWT_LR,12,2,1,1
+Venezuela,Klebsiella pneumoniae,Imipenem,1,R_LR,12,2,2,0
+Venezuela,Klebsiella pneumoniae,Meropenem,1,P75,12,2,2,0
+Venezuela,Klebsiella pneumoniae,Meropenem,1,P90,12,2,2,0
+Venezuela,Klebsiella pneumoniae,Meropenem,1,R,12,2,1,1
+Venezuela,Klebsiella pneumoniae,Meropenem,1,NWT_LR,12,2,2,0
+Venezuela,Klebsiella pneumoniae,Meropenem,1,R_LR,12,2,2,0

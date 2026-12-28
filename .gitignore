@@ -4,3 +4,5 @@ __pycache__/
 # Raw ATLAS data: kept local until the ATLAS terms of use are checked (see validation/raw/COLLECTION_LOG.md)
 validation/raw/*.xlsx
 validation/raw/atlas_mic_long.csv
+# Isolate-level ATLAS release and anything derived from it that is not aggregated
+source_data/

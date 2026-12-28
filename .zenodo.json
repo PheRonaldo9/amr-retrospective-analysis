@@ -1,7 +1,7 @@
 {
-  "title": "Code for: Change point detection in MIC percentile time series for surveillance of carbapenem resistance in Klebsiella pneumoniae and Escherichia coli",
+  "title": "Code and results for: Change point detection in MIC percentile time series for surveillance of carbapenem resistance in Klebsiella pneumoniae and Escherichia coli",
   "upload_type": "software",
-  "description": "Analysis code, pre-specified external validation plan and script, collection logs and summary results for a retrospective evaluation of change point detection on carbapenem MIC distributions (ATLAS, Pfizer; Vivli AMR Register), with an external validation in 32 countries. ATLAS data are not included; see README for how to obtain them. Supported by Wellcome [227486/A/23/Z].",
+  "description": "Analysis code, pre-specified protocol, summary results and figures for a retrospective evaluation of change point detection on carbapenem MIC distributions in 65 countries, using the isolate-level ATLAS release (Pfizer) obtained through the Vivli AMR Register. Countries are tiered by data availability; the main analysis covers 114 series in 29 countries, 2012-2023. The isolate-level source file is not included; see README for how to obtain it and for its checksum. Supersedes v1.0.0, which covered two countries with an external validation from the ATLAS website. Supported by Wellcome [227486/A/23/Z].",
   "creators": [
     {
       "name": "Awene, Pheroze",
@@ -25,6 +25,7 @@
     "Klebsiella pneumoniae",
     "Escherichia coli",
     "surveillance",
+    "data availability",
     "ATLAS",
     "Vivli"
   ]

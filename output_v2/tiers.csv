@@ -1,0 +1,261 @@
+country,species,drug,tier,isolates,years_with_data,run_years,first,last,isolates_in_run
+Argentina,Escherichia coli,Imipenem,1,1191,12,12,2012.0,2023.0,1191
+Argentina,Escherichia coli,Meropenem,1,1191,12,12,2012.0,2023.0,1191
+Argentina,Klebsiella pneumoniae,Imipenem,1,1147,12,12,2012.0,2023.0,1147
+Argentina,Klebsiella pneumoniae,Meropenem,1,1147,12,12,2012.0,2023.0,1147
+Australia,Escherichia coli,Imipenem,1,1422,12,12,2012.0,2023.0,1422
+Australia,Escherichia coli,Meropenem,1,1422,12,12,2012.0,2023.0,1422
+Australia,Klebsiella pneumoniae,Imipenem,1,1216,12,12,2012.0,2023.0,1216
+Australia,Klebsiella pneumoniae,Meropenem,1,1216,12,12,2012.0,2023.0,1216
+Austria,Escherichia coli,Imipenem,3,391,5,5,2012.0,2016.0,391
+Austria,Escherichia coli,Meropenem,3,391,5,5,2012.0,2016.0,391
+Austria,Klebsiella pneumoniae,Imipenem,3,289,5,4,2013.0,2016.0,270
+Austria,Klebsiella pneumoniae,Meropenem,3,289,5,4,2013.0,2016.0,270
+Belgium,Escherichia coli,Imipenem,1,1780,12,12,2012.0,2023.0,1780
+Belgium,Escherichia coli,Meropenem,1,1780,12,12,2012.0,2023.0,1780
+Belgium,Klebsiella pneumoniae,Imipenem,1,1460,12,12,2012.0,2023.0,1460
+Belgium,Klebsiella pneumoniae,Meropenem,1,1461,12,12,2012.0,2023.0,1461
+Brazil,Escherichia coli,Imipenem,1,1779,12,11,2013.0,2023.0,1752
+Brazil,Escherichia coli,Meropenem,1,1779,12,11,2013.0,2023.0,1752
+Brazil,Klebsiella pneumoniae,Imipenem,1,1793,12,11,2013.0,2023.0,1768
+Brazil,Klebsiella pneumoniae,Meropenem,1,1793,12,11,2013.0,2023.0,1768
+Bulgaria,Escherichia coli,Imipenem,4,50,2,0,,,0
+Bulgaria,Escherichia coli,Meropenem,4,50,2,0,,,0
+Bulgaria,Klebsiella pneumoniae,Imipenem,4,50,2,0,,,0
+Bulgaria,Klebsiella pneumoniae,Meropenem,4,50,2,0,,,0
+Cameroon,Escherichia coli,Imipenem,3,191,4,3,2020.0,2022.0,168
+Cameroon,Escherichia coli,Meropenem,3,191,4,3,2020.0,2022.0,168
+Cameroon,Klebsiella pneumoniae,Imipenem,3,160,4,2,2020.0,2021.0,123
+Cameroon,Klebsiella pneumoniae,Meropenem,3,160,4,2,2020.0,2021.0,123
+Canada,Escherichia coli,Imipenem,2,1145,6,6,2018.0,2023.0,1145
+Canada,Escherichia coli,Meropenem,2,1145,6,6,2018.0,2023.0,1145
+Canada,Klebsiella pneumoniae,Imipenem,2,928,6,6,2018.0,2023.0,928
+Canada,Klebsiella pneumoniae,Meropenem,2,928,6,6,2018.0,2023.0,928
+Chile,Escherichia coli,Imipenem,1,1114,12,12,2012.0,2023.0,1114
+Chile,Escherichia coli,Meropenem,1,1114,12,12,2012.0,2023.0,1114
+Chile,Klebsiella pneumoniae,Imipenem,1,1022,12,12,2012.0,2023.0,1022
+Chile,Klebsiella pneumoniae,Meropenem,1,1022,12,12,2012.0,2023.0,1022
+China,Escherichia coli,Imipenem,1,3804,12,12,2012.0,2023.0,3804
+China,Escherichia coli,Meropenem,1,3804,12,12,2012.0,2023.0,3804
+China,Klebsiella pneumoniae,Imipenem,1,3578,12,12,2012.0,2023.0,3578
+China,Klebsiella pneumoniae,Meropenem,1,3578,12,12,2012.0,2023.0,3578
+Colombia,Escherichia coli,Imipenem,1,1412,12,12,2012.0,2023.0,1412
+Colombia,Escherichia coli,Meropenem,1,1412,12,12,2012.0,2023.0,1412
+Colombia,Klebsiella pneumoniae,Imipenem,1,1232,12,12,2012.0,2023.0,1232
+Colombia,Klebsiella pneumoniae,Meropenem,1,1232,12,12,2012.0,2023.0,1232
+Costa Rica,Escherichia coli,Imipenem,3,167,6,1,2021.0,2021.0,41
+Costa Rica,Escherichia coli,Meropenem,3,167,6,1,2021.0,2021.0,41
+Costa Rica,Klebsiella pneumoniae,Imipenem,3,154,6,1,2021.0,2021.0,35
+Costa Rica,Klebsiella pneumoniae,Meropenem,3,154,6,1,2021.0,2021.0,35
+Croatia,Escherichia coli,Imipenem,2,653,6,6,2018.0,2023.0,653
+Croatia,Escherichia coli,Meropenem,2,653,6,6,2018.0,2023.0,653
+Croatia,Klebsiella pneumoniae,Imipenem,2,572,6,6,2018.0,2023.0,572
+Croatia,Klebsiella pneumoniae,Meropenem,2,572,6,6,2018.0,2023.0,572
+Czech Republic,Escherichia coli,Imipenem,1,1216,12,12,2012.0,2023.0,1216
+Czech Republic,Escherichia coli,Meropenem,1,1216,12,12,2012.0,2023.0,1216
+Czech Republic,Klebsiella pneumoniae,Imipenem,1,1146,12,12,2012.0,2023.0,1146
+Czech Republic,Klebsiella pneumoniae,Meropenem,1,1146,12,12,2012.0,2023.0,1146
+Denmark,Escherichia coli,Imipenem,2,571,12,6,2012.0,2017.0,394
+Denmark,Escherichia coli,Meropenem,2,571,12,6,2012.0,2017.0,394
+Denmark,Klebsiella pneumoniae,Imipenem,3,454,12,5,2013.0,2017.0,309
+Denmark,Klebsiella pneumoniae,Meropenem,3,454,12,5,2013.0,2017.0,309
+Dominican Republic,Escherichia coli,Imipenem,3,163,6,1,2018.0,2018.0,32
+Dominican Republic,Escherichia coli,Meropenem,3,163,6,1,2018.0,2018.0,32
+Dominican Republic,Klebsiella pneumoniae,Imipenem,3,174,6,3,2020.0,2022.0,103
+Dominican Republic,Klebsiella pneumoniae,Meropenem,3,174,6,3,2020.0,2022.0,103
+Finland,Escherichia coli,Imipenem,4,130,6,0,,,0
+Finland,Escherichia coli,Meropenem,4,130,6,0,,,0
+Finland,Klebsiella pneumoniae,Imipenem,4,60,6,0,,,0
+Finland,Klebsiella pneumoniae,Meropenem,4,60,6,0,,,0
+France,Escherichia coli,Imipenem,1,2710,12,12,2012.0,2023.0,2710
+France,Escherichia coli,Meropenem,1,2710,12,12,2012.0,2023.0,2710
+France,Klebsiella pneumoniae,Imipenem,1,2141,12,12,2012.0,2023.0,2141
+France,Klebsiella pneumoniae,Meropenem,1,2141,12,12,2012.0,2023.0,2141
+Germany,Escherichia coli,Imipenem,1,2427,12,12,2012.0,2023.0,2427
+Germany,Escherichia coli,Meropenem,1,2427,12,12,2012.0,2023.0,2427
+Germany,Klebsiella pneumoniae,Imipenem,1,1921,12,12,2012.0,2023.0,1921
+Germany,Klebsiella pneumoniae,Meropenem,1,1921,12,12,2012.0,2023.0,1921
+Ghana,Escherichia coli,Imipenem,3,80,3,1,2022.0,2022.0,40
+Ghana,Escherichia coli,Meropenem,3,80,3,1,2022.0,2022.0,40
+Ghana,Klebsiella pneumoniae,Imipenem,4,20,3,0,,,0
+Ghana,Klebsiella pneumoniae,Meropenem,4,20,3,0,,,0
+Greece,Escherichia coli,Imipenem,1,1236,12,12,2012.0,2023.0,1236
+Greece,Escherichia coli,Meropenem,1,1236,12,12,2012.0,2023.0,1236
+Greece,Klebsiella pneumoniae,Imipenem,1,1124,12,12,2012.0,2023.0,1124
+Greece,Klebsiella pneumoniae,Meropenem,1,1124,12,12,2012.0,2023.0,1124
+Guatemala,Escherichia coli,Imipenem,2,424,6,6,2018.0,2023.0,424
+Guatemala,Escherichia coli,Meropenem,2,424,6,6,2018.0,2023.0,424
+Guatemala,Klebsiella pneumoniae,Imipenem,2,415,6,6,2018.0,2023.0,415
+Guatemala,Klebsiella pneumoniae,Meropenem,2,415,6,6,2018.0,2023.0,415
+Hong Kong,Escherichia coli,Imipenem,3,316,6,2,2020.0,2021.0,217
+Hong Kong,Escherichia coli,Meropenem,3,316,6,2,2020.0,2021.0,217
+Hong Kong,Klebsiella pneumoniae,Imipenem,3,250,6,3,2019.0,2021.0,188
+Hong Kong,Klebsiella pneumoniae,Meropenem,3,250,6,3,2019.0,2021.0,188
+Hungary,Escherichia coli,Imipenem,1,1099,12,12,2012.0,2023.0,1099
+Hungary,Escherichia coli,Meropenem,1,1099,12,12,2012.0,2023.0,1099
+Hungary,Klebsiella pneumoniae,Imipenem,1,980,12,12,2012.0,2023.0,980
+Hungary,Klebsiella pneumoniae,Meropenem,1,980,12,12,2012.0,2023.0,980
+India,Escherichia coli,Imipenem,2,2227,6,6,2018.0,2023.0,2227
+India,Escherichia coli,Meropenem,2,2227,6,6,2018.0,2023.0,2227
+India,Klebsiella pneumoniae,Imipenem,2,2454,6,6,2018.0,2023.0,2454
+India,Klebsiella pneumoniae,Meropenem,2,2454,6,6,2018.0,2023.0,2454
+Ireland,Escherichia coli,Imipenem,2,383,7,6,2018.0,2023.0,358
+Ireland,Escherichia coli,Meropenem,2,383,7,6,2018.0,2023.0,358
+Ireland,Klebsiella pneumoniae,Imipenem,2,259,7,6,2018.0,2023.0,244
+Ireland,Klebsiella pneumoniae,Meropenem,2,259,7,6,2018.0,2023.0,244
+Israel,Escherichia coli,Imipenem,1,1367,12,12,2012.0,2023.0,1367
+Israel,Escherichia coli,Meropenem,1,1367,12,12,2012.0,2023.0,1367
+Israel,Klebsiella pneumoniae,Imipenem,1,1280,12,12,2012.0,2023.0,1280
+Israel,Klebsiella pneumoniae,Meropenem,1,1280,12,12,2012.0,2023.0,1280
+Italy,Escherichia coli,Imipenem,1,2700,12,12,2012.0,2023.0,2700
+Italy,Escherichia coli,Meropenem,1,2700,12,12,2012.0,2023.0,2700
+Italy,Klebsiella pneumoniae,Imipenem,1,2511,12,12,2012.0,2023.0,2511
+Italy,Klebsiella pneumoniae,Meropenem,1,2511,12,12,2012.0,2023.0,2511
+Ivory Coast,Escherichia coli,Imipenem,3,125,4,3,2021.0,2023.0,104
+Ivory Coast,Escherichia coli,Meropenem,3,125,4,3,2021.0,2023.0,104
+Ivory Coast,Klebsiella pneumoniae,Imipenem,3,142,4,4,2020.0,2023.0,142
+Ivory Coast,Klebsiella pneumoniae,Meropenem,3,142,4,4,2020.0,2023.0,142
+Japan,Escherichia coli,Imipenem,1,833,12,12,2012.0,2023.0,833
+Japan,Escherichia coli,Meropenem,1,833,12,12,2012.0,2023.0,833
+Japan,Klebsiella pneumoniae,Imipenem,1,580,12,12,2012.0,2023.0,580
+Japan,Klebsiella pneumoniae,Meropenem,1,580,12,12,2012.0,2023.0,580
+Jordan,Escherichia coli,Imipenem,3,134,5,1,2020.0,2020.0,33
+Jordan,Escherichia coli,Meropenem,3,134,5,1,2020.0,2020.0,33
+Jordan,Klebsiella pneumoniae,Imipenem,3,138,5,3,2021.0,2023.0,98
+Jordan,Klebsiella pneumoniae,Meropenem,3,138,5,3,2021.0,2023.0,98
+Kenya,Escherichia coli,Imipenem,3,171,5,2,2013.0,2014.0,91
+Kenya,Escherichia coli,Meropenem,3,171,5,2,2013.0,2014.0,91
+Kenya,Klebsiella pneumoniae,Imipenem,3,123,5,1,2014.0,2014.0,46
+Kenya,Klebsiella pneumoniae,Meropenem,3,123,5,1,2014.0,2014.0,46
+Kuwait,Escherichia coli,Imipenem,1,1088,12,12,2012.0,2023.0,1088
+Kuwait,Escherichia coli,Meropenem,1,1088,12,12,2012.0,2023.0,1088
+Kuwait,Klebsiella pneumoniae,Imipenem,1,1146,12,11,2013.0,2023.0,1128
+Kuwait,Klebsiella pneumoniae,Meropenem,1,1146,12,11,2013.0,2023.0,1128
+Latvia,Escherichia coli,Imipenem,3,177,5,2,2021.0,2022.0,102
+Latvia,Escherichia coli,Meropenem,3,177,5,2,2021.0,2022.0,102
+Latvia,Klebsiella pneumoniae,Imipenem,3,204,5,4,2019.0,2022.0,180
+Latvia,Klebsiella pneumoniae,Meropenem,3,204,5,4,2019.0,2022.0,180
+Lithuania,Escherichia coli,Imipenem,2,308,6,6,2018.0,2023.0,308
+Lithuania,Escherichia coli,Meropenem,2,308,6,6,2018.0,2023.0,308
+Lithuania,Klebsiella pneumoniae,Imipenem,2,331,6,6,2018.0,2023.0,331
+Lithuania,Klebsiella pneumoniae,Meropenem,2,331,6,6,2018.0,2023.0,331
+Malawi,Escherichia coli,Imipenem,3,61,3,1,2022.0,2022.0,32
+Malawi,Escherichia coli,Meropenem,3,61,3,1,2022.0,2022.0,32
+Malawi,Klebsiella pneumoniae,Imipenem,3,55,3,1,2022.0,2022.0,32
+Malawi,Klebsiella pneumoniae,Meropenem,3,55,3,1,2022.0,2022.0,32
+Malaysia,Escherichia coli,Imipenem,2,598,9,6,2018.0,2023.0,383
+Malaysia,Escherichia coli,Meropenem,2,598,9,6,2018.0,2023.0,383
+Malaysia,Klebsiella pneumoniae,Imipenem,2,700,9,6,2018.0,2023.0,459
+Malaysia,Klebsiella pneumoniae,Meropenem,2,700,9,6,2018.0,2023.0,459
+Mexico,Escherichia coli,Imipenem,1,2239,12,12,2012.0,2023.0,2239
+Mexico,Escherichia coli,Meropenem,1,2239,12,12,2012.0,2023.0,2239
+Mexico,Klebsiella pneumoniae,Imipenem,1,1901,12,12,2012.0,2023.0,1901
+Mexico,Klebsiella pneumoniae,Meropenem,1,1901,12,12,2012.0,2023.0,1901
+Morocco,Escherichia coli,Imipenem,2,421,6,6,2018.0,2023.0,421
+Morocco,Escherichia coli,Meropenem,2,421,6,6,2018.0,2023.0,421
+Morocco,Klebsiella pneumoniae,Imipenem,2,482,6,6,2018.0,2023.0,482
+Morocco,Klebsiella pneumoniae,Meropenem,2,482,6,6,2018.0,2023.0,482
+Netherlands,Escherichia coli,Imipenem,1,580,12,10,2012.0,2021.0,534
+Netherlands,Escherichia coli,Meropenem,1,580,12,10,2012.0,2021.0,534
+Netherlands,Klebsiella pneumoniae,Imipenem,3,522,12,5,2013.0,2017.0,320
+Netherlands,Klebsiella pneumoniae,Meropenem,3,522,12,5,2013.0,2017.0,320
+New Zealand,Escherichia coli,Imipenem,3,245,5,5,2019.0,2023.0,245
+New Zealand,Escherichia coli,Meropenem,3,245,5,5,2019.0,2023.0,245
+New Zealand,Klebsiella pneumoniae,Imipenem,3,184,5,4,2020.0,2023.0,175
+New Zealand,Klebsiella pneumoniae,Meropenem,3,184,5,4,2020.0,2023.0,175
+Nigeria,Escherichia coli,Imipenem,2,927,8,6,2018.0,2023.0,823
+Nigeria,Escherichia coli,Meropenem,2,927,8,6,2018.0,2023.0,823
+Nigeria,Klebsiella pneumoniae,Imipenem,2,864,8,6,2018.0,2023.0,737
+Nigeria,Klebsiella pneumoniae,Meropenem,2,864,8,6,2018.0,2023.0,737
+Panama,Escherichia coli,Imipenem,2,329,6,6,2018.0,2023.0,329
+Panama,Escherichia coli,Meropenem,2,329,6,6,2018.0,2023.0,329
+Panama,Klebsiella pneumoniae,Imipenem,2,354,6,6,2018.0,2023.0,354
+Panama,Klebsiella pneumoniae,Meropenem,2,354,6,6,2018.0,2023.0,354
+Philippines,Escherichia coli,Imipenem,1,1219,12,12,2012.0,2023.0,1219
+Philippines,Escherichia coli,Meropenem,1,1219,12,12,2012.0,2023.0,1219
+Philippines,Klebsiella pneumoniae,Imipenem,1,1297,12,12,2012.0,2023.0,1297
+Philippines,Klebsiella pneumoniae,Meropenem,1,1297,12,12,2012.0,2023.0,1297
+Poland,Escherichia coli,Imipenem,1,1018,11,11,2013.0,2023.0,1018
+Poland,Escherichia coli,Meropenem,1,1018,11,11,2013.0,2023.0,1018
+Poland,Klebsiella pneumoniae,Imipenem,1,987,11,11,2013.0,2023.0,987
+Poland,Klebsiella pneumoniae,Meropenem,1,987,11,11,2013.0,2023.0,987
+Portugal,Escherichia coli,Imipenem,1,1561,12,12,2012.0,2023.0,1561
+Portugal,Escherichia coli,Meropenem,1,1561,12,12,2012.0,2023.0,1561
+Portugal,Klebsiella pneumoniae,Imipenem,1,1528,12,12,2012.0,2023.0,1528
+Portugal,Klebsiella pneumoniae,Meropenem,1,1528,12,12,2012.0,2023.0,1528
+Qatar,Escherichia coli,Imipenem,4,127,5,0,,,0
+Qatar,Escherichia coli,Meropenem,4,127,5,0,,,0
+Qatar,Klebsiella pneumoniae,Imipenem,3,162,5,5,2019.0,2023.0,162
+Qatar,Klebsiella pneumoniae,Meropenem,3,162,5,5,2019.0,2023.0,162
+Romania,Escherichia coli,Imipenem,2,831,12,6,2018.0,2023.0,487
+Romania,Escherichia coli,Meropenem,2,831,12,6,2018.0,2023.0,487
+Romania,Klebsiella pneumoniae,Imipenem,2,893,12,7,2017.0,2023.0,606
+Romania,Klebsiella pneumoniae,Meropenem,2,893,12,7,2017.0,2023.0,606
+Russia,Escherichia coli,Imipenem,2,1616,8,8,2012.0,2019.0,1616
+Russia,Escherichia coli,Meropenem,2,1616,8,8,2012.0,2019.0,1616
+Russia,Klebsiella pneumoniae,Imipenem,2,1612,8,8,2012.0,2019.0,1612
+Russia,Klebsiella pneumoniae,Meropenem,2,1612,8,8,2012.0,2019.0,1612
+Saudi Arabia,Escherichia coli,Imipenem,4,105,4,0,,,0
+Saudi Arabia,Escherichia coli,Meropenem,4,105,4,0,,,0
+Saudi Arabia,Klebsiella pneumoniae,Imipenem,3,128,4,3,2019.0,2021.0,105
+Saudi Arabia,Klebsiella pneumoniae,Meropenem,3,128,4,3,2019.0,2021.0,105
+Singapore,Escherichia coli,Imipenem,4,25,1,0,,,0
+Singapore,Escherichia coli,Meropenem,4,25,1,0,,,0
+Singapore,Klebsiella pneumoniae,Imipenem,4,23,1,0,,,0
+Singapore,Klebsiella pneumoniae,Meropenem,4,23,1,0,,,0
+Slovenia,Escherichia coli,Imipenem,3,137,4,3,2020.0,2022.0,109
+Slovenia,Escherichia coli,Meropenem,3,137,4,3,2020.0,2022.0,109
+Slovenia,Klebsiella pneumoniae,Imipenem,4,69,4,0,,,0
+Slovenia,Klebsiella pneumoniae,Meropenem,4,69,4,0,,,0
+South Africa,Escherichia coli,Imipenem,1,1304,12,12,2012.0,2023.0,1304
+South Africa,Escherichia coli,Meropenem,1,1304,12,12,2012.0,2023.0,1304
+South Africa,Klebsiella pneumoniae,Imipenem,1,1252,12,12,2012.0,2023.0,1252
+South Africa,Klebsiella pneumoniae,Meropenem,1,1252,12,12,2012.0,2023.0,1252
+South Korea,Escherichia coli,Imipenem,1,1966,12,12,2012.0,2023.0,1966
+South Korea,Escherichia coli,Meropenem,1,1966,12,12,2012.0,2023.0,1966
+South Korea,Klebsiella pneumoniae,Imipenem,1,1169,12,12,2012.0,2023.0,1169
+South Korea,Klebsiella pneumoniae,Meropenem,1,1169,12,12,2012.0,2023.0,1169
+Spain,Escherichia coli,Imipenem,1,2790,12,12,2012.0,2023.0,2790
+Spain,Escherichia coli,Meropenem,1,2790,12,12,2012.0,2023.0,2790
+Spain,Klebsiella pneumoniae,Imipenem,1,2535,12,12,2012.0,2023.0,2535
+Spain,Klebsiella pneumoniae,Meropenem,1,2535,12,12,2012.0,2023.0,2535
+Sweden,Escherichia coli,Imipenem,3,432,10,3,2012.0,2014.0,231
+Sweden,Escherichia coli,Meropenem,3,432,10,3,2012.0,2014.0,231
+Sweden,Klebsiella pneumoniae,Imipenem,3,307,10,3,2012.0,2014.0,163
+Sweden,Klebsiella pneumoniae,Meropenem,3,307,10,3,2012.0,2014.0,163
+Switzerland,Escherichia coli,Imipenem,2,297,6,6,2018.0,2023.0,297
+Switzerland,Escherichia coli,Meropenem,2,297,6,6,2018.0,2023.0,297
+Switzerland,Klebsiella pneumoniae,Imipenem,3,205,6,3,2021.0,2023.0,104
+Switzerland,Klebsiella pneumoniae,Meropenem,3,205,6,3,2021.0,2023.0,104
+Taiwan,Escherichia coli,Imipenem,1,1363,12,12,2012.0,2023.0,1363
+Taiwan,Escherichia coli,Meropenem,1,1363,12,12,2012.0,2023.0,1363
+Taiwan,Klebsiella pneumoniae,Imipenem,1,1376,12,12,2012.0,2023.0,1376
+Taiwan,Klebsiella pneumoniae,Meropenem,1,1376,12,12,2012.0,2023.0,1376
+Thailand,Escherichia coli,Imipenem,1,1295,12,12,2012.0,2023.0,1295
+Thailand,Escherichia coli,Meropenem,1,1295,12,12,2012.0,2023.0,1295
+Thailand,Klebsiella pneumoniae,Imipenem,1,1393,12,12,2012.0,2023.0,1393
+Thailand,Klebsiella pneumoniae,Meropenem,1,1393,12,12,2012.0,2023.0,1393
+Turkey,Escherichia coli,Imipenem,1,1611,12,12,2012.0,2023.0,1611
+Turkey,Escherichia coli,Meropenem,1,1611,12,12,2012.0,2023.0,1611
+Turkey,Klebsiella pneumoniae,Imipenem,1,1446,12,12,2012.0,2023.0,1446
+Turkey,Klebsiella pneumoniae,Meropenem,1,1446,12,12,2012.0,2023.0,1446
+Uganda,Escherichia coli,Imipenem,3,91,3,2,2022.0,2023.0,65
+Uganda,Escherichia coli,Meropenem,3,91,3,2,2022.0,2023.0,65
+Uganda,Klebsiella pneumoniae,Imipenem,4,64,3,0,,,0
+Uganda,Klebsiella pneumoniae,Meropenem,4,64,3,0,,,0
+Ukraine,Escherichia coli,Imipenem,3,277,6,2,2020.0,2021.0,141
+Ukraine,Escherichia coli,Meropenem,3,277,6,2,2020.0,2021.0,141
+Ukraine,Klebsiella pneumoniae,Imipenem,2,350,6,6,2018.0,2023.0,350
+Ukraine,Klebsiella pneumoniae,Meropenem,2,350,6,6,2018.0,2023.0,350
+United Kingdom,Escherichia coli,Imipenem,1,1397,12,12,2012.0,2023.0,1397
+United Kingdom,Escherichia coli,Meropenem,1,1397,12,12,2012.0,2023.0,1397
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,1067,12,11,2013.0,2023.0,1043
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,1067,12,11,2013.0,2023.0,1043
+United States,Escherichia coli,Imipenem,2,6254,11,6,2018.0,2023.0,3738
+United States,Escherichia coli,Meropenem,2,6254,11,6,2018.0,2023.0,3738
+United States,Klebsiella pneumoniae,Imipenem,2,4968,11,6,2018.0,2023.0,2992
+United States,Klebsiella pneumoniae,Meropenem,2,4968,11,6,2018.0,2023.0,2992
+Venezuela,Escherichia coli,Imipenem,1,1165,12,12,2012.0,2023.0,1165
+Venezuela,Escherichia coli,Meropenem,1,1165,12,12,2012.0,2023.0,1165
+Venezuela,Klebsiella pneumoniae,Imipenem,1,920,12,12,2012.0,2023.0,920
+Venezuela,Klebsiella pneumoniae,Meropenem,1,920,12,12,2012.0,2023.0,920
