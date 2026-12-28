@@ -1,0 +1,6 @@
+# Isolate totals per country (sum of N over 2004-2025) read from the ATLAS MIC Distribution page, 28 Dec 2026, for cross-checking the export files.
+Escherichia coli|Meropenem|A rows=560 N=80650 Argentina:2146,Australia:2036,Belgium:3555,Brazil:2447,Canada:3044,Chile:1655,China:5220,Colombia:2379,Croatia:1347,Czech Republic:1825,France:6717,Germany:6075,Greece:1985,Guatemala:1027,Hungary:1616,Ireland:1093,Italy:6859,Japan:1075,Kuwait:1414,Mexico:4026,Netherlands:956,Philippines:1490,Poland:1589,Portugal:2449,South Korea:2680,Spain:7525,Switzerland:858,Taiwan:1875,Thailand:1659,Turkey:2028
+Escherichia coli|Meropenem|B rows=38 N=3843 United Kingdom:2191,Venezuela:1652
+Escherichia coli|Imipenem|B rows=31 N=3074 United Kingdom:1773,Venezuela:1301
+Klebsiella pneumoniae|Imipenem|B rows=30 N=2415 United Kingdom:1371,Venezuela:1044
+Klebsiella pneumoniae|Meropenem|B rows=40 N=3036 United Kingdom:1656,Venezuela:1380

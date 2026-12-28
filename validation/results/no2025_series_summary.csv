@@ -1,0 +1,449 @@
+country,pathogen,antimicrobial,method,first_year,last_year,n_years,eligible_years,tn_years,false_alarms
+Argentina,Escherichia coli,Imipenem,A,2012,2024,13,6,5,1
+Argentina,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Argentina,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Argentina,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Argentina,Escherichia coli,Meropenem,A,2012,2024,13,6,5,1
+Argentina,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Argentina,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Argentina,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Argentina,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,0,0,0
+Argentina,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,0,0,0
+Australia,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Australia,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Australia,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Australia,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Australia,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Australia,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Australia,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Australia,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,6,6,0
+Australia,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,6,6,0
+Belgium,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Belgium,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Belgium,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Belgium,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Belgium,Escherichia coli,Meropenem,A,2007,2024,18,11,11,0
+Belgium,Escherichia coli,Meropenem,B,2007,2024,18,11,11,0
+Belgium,Escherichia coli,Meropenem,C,2007,2024,18,11,11,0
+Belgium,Escherichia coli,Meropenem,D,2007,2024,18,11,11,0
+Belgium,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,5,5,0
+Belgium,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,5,5,0
+Belgium,Klebsiella pneumoniae,Meropenem,A,2007,2024,18,10,9,1
+Belgium,Klebsiella pneumoniae,Meropenem,B,2007,2024,18,10,9,1
+Belgium,Klebsiella pneumoniae,Meropenem,C,2007,2024,18,10,9,1
+Belgium,Klebsiella pneumoniae,Meropenem,D,2007,2024,18,10,8,2
+Brazil,Escherichia coli,Imipenem,A,2013,2024,12,5,5,0
+Brazil,Escherichia coli,Imipenem,B,2013,2024,12,5,5,0
+Brazil,Escherichia coli,Imipenem,C,2013,2024,12,5,4,1
+Brazil,Escherichia coli,Imipenem,D,2013,2024,12,5,5,0
+Brazil,Escherichia coli,Meropenem,A,2013,2024,12,5,5,0
+Brazil,Escherichia coli,Meropenem,B,2013,2024,12,5,5,0
+Brazil,Escherichia coli,Meropenem,C,2013,2024,12,5,5,0
+Brazil,Escherichia coli,Meropenem,D,2013,2024,12,5,5,0
+Brazil,Klebsiella pneumoniae,Imipenem,A,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,B,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,C,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Imipenem,D,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,A,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,B,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,C,2013,2024,12,0,0,0
+Brazil,Klebsiella pneumoniae,Meropenem,D,2013,2024,12,0,0,0
+Canada,Escherichia coli,Meropenem,A,2007,2024,18,11,11,0
+Canada,Escherichia coli,Meropenem,B,2007,2024,18,11,11,0
+Canada,Escherichia coli,Meropenem,C,2007,2024,18,11,11,0
+Canada,Escherichia coli,Meropenem,D,2007,2024,18,11,11,0
+Canada,Klebsiella pneumoniae,Meropenem,A,2007,2024,18,11,11,0
+Canada,Klebsiella pneumoniae,Meropenem,B,2007,2024,18,11,11,0
+Canada,Klebsiella pneumoniae,Meropenem,C,2007,2024,18,11,11,0
+Canada,Klebsiella pneumoniae,Meropenem,D,2007,2024,18,11,10,1
+Chile,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Chile,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Chile,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Chile,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Chile,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Chile,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Chile,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Chile,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Chile,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,3,2,1
+Chile,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,3,2,1
+Chile,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,3,2,1
+Chile,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,3,3,0
+Chile,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,3,2,1
+Chile,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,3,2,1
+Chile,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,3,3,0
+Chile,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,3,3,0
+China,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+China,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+China,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+China,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+China,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+China,Escherichia coli,Meropenem,B,2012,2024,13,6,5,1
+China,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+China,Escherichia coli,Meropenem,D,2012,2024,13,6,5,1
+China,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,0,0,0
+China,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,0,0,0
+Colombia,Escherichia coli,Imipenem,A,2012,2024,13,5,5,0
+Colombia,Escherichia coli,Imipenem,B,2012,2024,13,5,5,0
+Colombia,Escherichia coli,Imipenem,C,2012,2024,13,5,5,0
+Colombia,Escherichia coli,Imipenem,D,2012,2024,13,5,5,0
+Colombia,Escherichia coli,Meropenem,A,2008,2024,17,9,9,0
+Colombia,Escherichia coli,Meropenem,B,2008,2024,17,9,9,0
+Colombia,Escherichia coli,Meropenem,C,2008,2024,17,9,9,0
+Colombia,Escherichia coli,Meropenem,D,2008,2024,17,9,9,0
+Colombia,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,0,0,0
+Colombia,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,0,0,0
+Colombia,Klebsiella pneumoniae,Meropenem,A,2008,2024,17,5,5,0
+Colombia,Klebsiella pneumoniae,Meropenem,B,2008,2024,17,5,5,0
+Colombia,Klebsiella pneumoniae,Meropenem,C,2008,2024,17,5,5,0
+Colombia,Klebsiella pneumoniae,Meropenem,D,2008,2024,17,5,5,0
+Croatia,Escherichia coli,Meropenem,A,2014,2024,11,4,4,0
+Croatia,Escherichia coli,Meropenem,B,2014,2024,11,4,4,0
+Croatia,Escherichia coli,Meropenem,C,2014,2024,11,4,4,0
+Croatia,Escherichia coli,Meropenem,D,2014,2024,11,4,4,0
+Czech Republic,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Czech Republic,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Czech Republic,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Czech Republic,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Czech Republic,Escherichia coli,Meropenem,A,2012,2024,13,6,5,1
+Czech Republic,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Czech Republic,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Czech Republic,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,6,6,0
+Czech Republic,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,6,6,0
+France,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+France,Escherichia coli,Imipenem,B,2012,2024,13,6,5,1
+France,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+France,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+France,Escherichia coli,Meropenem,A,2006,2024,19,12,12,0
+France,Escherichia coli,Meropenem,B,2006,2024,19,12,12,0
+France,Escherichia coli,Meropenem,C,2006,2024,19,12,12,0
+France,Escherichia coli,Meropenem,D,2006,2024,19,12,12,0
+France,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,6,6,0
+France,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,6,6,0
+France,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,6,6,0
+France,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,6,6,0
+France,Klebsiella pneumoniae,Meropenem,A,2007,2024,18,11,11,0
+France,Klebsiella pneumoniae,Meropenem,B,2007,2024,18,11,11,0
+France,Klebsiella pneumoniae,Meropenem,C,2007,2024,18,11,11,0
+France,Klebsiella pneumoniae,Meropenem,D,2007,2024,18,11,11,0
+Germany,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Germany,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Germany,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Germany,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Germany,Escherichia coli,Meropenem,A,2007,2024,18,11,11,0
+Germany,Escherichia coli,Meropenem,B,2007,2024,18,11,11,0
+Germany,Escherichia coli,Meropenem,C,2007,2024,18,11,11,0
+Germany,Escherichia coli,Meropenem,D,2007,2024,18,11,11,0
+Germany,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,6,6,0
+Germany,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,6,6,0
+Germany,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,6,6,0
+Germany,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,6,6,0
+Germany,Klebsiella pneumoniae,Meropenem,A,2007,2024,18,11,11,0
+Germany,Klebsiella pneumoniae,Meropenem,B,2007,2024,18,11,11,0
+Germany,Klebsiella pneumoniae,Meropenem,C,2007,2024,18,11,11,0
+Germany,Klebsiella pneumoniae,Meropenem,D,2007,2024,18,11,11,0
+Greece,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Greece,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Greece,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Greece,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Greece,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Greece,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Greece,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Greece,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Greece,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,0,0,0
+Greece,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,0,0,0
+Guatemala,Escherichia coli,Meropenem,A,2015,2024,10,0,0,0
+Guatemala,Escherichia coli,Meropenem,B,2015,2024,10,0,0,0
+Guatemala,Escherichia coli,Meropenem,C,2015,2024,10,0,0,0
+Guatemala,Escherichia coli,Meropenem,D,2015,2024,10,0,0,0
+Hungary,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Hungary,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Hungary,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,3,2,1
+Hungary,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,3,2,1
+Ireland,Escherichia coli,Meropenem,A,2007,2024,18,11,10,1
+Ireland,Escherichia coli,Meropenem,B,2007,2024,18,11,11,0
+Ireland,Escherichia coli,Meropenem,C,2007,2024,18,11,11,0
+Ireland,Escherichia coli,Meropenem,D,2007,2024,18,11,11,0
+Italy,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Italy,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Italy,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Italy,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Italy,Escherichia coli,Meropenem,A,2006,2024,19,12,12,0
+Italy,Escherichia coli,Meropenem,B,2006,2024,19,12,12,0
+Italy,Escherichia coli,Meropenem,C,2006,2024,19,12,12,0
+Italy,Escherichia coli,Meropenem,D,2006,2024,19,12,12,0
+Italy,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,0,0,0
+Italy,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,A,2006,2024,19,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,B,2006,2024,19,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,C,2006,2024,19,0,0,0
+Italy,Klebsiella pneumoniae,Meropenem,D,2006,2024,19,0,0,0
+Japan,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Japan,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Japan,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Japan,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Japan,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Japan,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Japan,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Japan,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,6,6,0
+Japan,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Kuwait,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Kuwait,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Kuwait,Klebsiella pneumoniae,Imipenem,A,2013,2024,12,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,B,2013,2024,12,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,C,2013,2024,12,0,0,0
+Kuwait,Klebsiella pneumoniae,Imipenem,D,2013,2024,12,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,0,0,0
+Kuwait,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,0,0,0
+Mexico,Escherichia coli,Imipenem,A,2012,2024,13,5,4,1
+Mexico,Escherichia coli,Imipenem,B,2012,2024,13,5,4,1
+Mexico,Escherichia coli,Imipenem,C,2012,2024,13,5,5,0
+Mexico,Escherichia coli,Imipenem,D,2012,2024,13,5,4,1
+Mexico,Escherichia coli,Meropenem,A,2012,2024,13,5,5,0
+Mexico,Escherichia coli,Meropenem,B,2012,2024,13,5,4,1
+Mexico,Escherichia coli,Meropenem,C,2012,2024,13,5,5,0
+Mexico,Escherichia coli,Meropenem,D,2012,2024,13,5,5,0
+Mexico,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,3,2,1
+Mexico,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,3,1,2
+Mexico,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,3,2,1
+Mexico,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,3,2,1
+Mexico,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,3,2,1
+Mexico,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,3,2,1
+Mexico,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,3,2,1
+Mexico,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,3,3,0
+Netherlands,Escherichia coli,Imipenem,A,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,B,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,C,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Imipenem,D,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,A,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,B,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,C,2012,2021,10,3,3,0
+Netherlands,Escherichia coli,Meropenem,D,2012,2021,10,3,3,0
+Philippines,Escherichia coli,Imipenem,A,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Imipenem,B,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Imipenem,C,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Imipenem,D,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Meropenem,A,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Meropenem,B,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Meropenem,C,2012,2024,13,5,5,0
+Philippines,Escherichia coli,Meropenem,D,2012,2024,13,5,5,0
+Philippines,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,4,4,0
+Philippines,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,4,4,0
+Philippines,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,4,4,0
+Philippines,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,4,3,1
+Philippines,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,4,4,0
+Philippines,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,4,4,0
+Poland,Escherichia coli,Imipenem,A,2013,2024,12,5,5,0
+Poland,Escherichia coli,Imipenem,B,2013,2024,12,5,5,0
+Poland,Escherichia coli,Imipenem,C,2013,2024,12,5,5,0
+Poland,Escherichia coli,Imipenem,D,2013,2024,12,5,5,0
+Poland,Escherichia coli,Meropenem,A,2013,2024,12,5,5,0
+Poland,Escherichia coli,Meropenem,B,2013,2024,12,5,5,0
+Poland,Escherichia coli,Meropenem,C,2013,2024,12,5,5,0
+Poland,Escherichia coli,Meropenem,D,2013,2024,12,5,5,0
+Poland,Klebsiella pneumoniae,Imipenem,A,2013,2024,12,1,0,1
+Poland,Klebsiella pneumoniae,Imipenem,B,2013,2024,12,1,0,1
+Poland,Klebsiella pneumoniae,Imipenem,C,2013,2024,12,1,1,0
+Poland,Klebsiella pneumoniae,Imipenem,D,2013,2024,12,1,1,0
+Poland,Klebsiella pneumoniae,Meropenem,A,2013,2024,12,2,1,1
+Poland,Klebsiella pneumoniae,Meropenem,B,2013,2024,12,2,1,1
+Poland,Klebsiella pneumoniae,Meropenem,C,2013,2024,12,2,1,1
+Poland,Klebsiella pneumoniae,Meropenem,D,2013,2024,12,2,1,1
+Portugal,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Portugal,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Portugal,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Portugal,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Portugal,Escherichia coli,Meropenem,A,2008,2024,17,10,9,1
+Portugal,Escherichia coli,Meropenem,B,2008,2024,17,10,10,0
+Portugal,Escherichia coli,Meropenem,C,2008,2024,17,10,10,0
+Portugal,Escherichia coli,Meropenem,D,2008,2024,17,10,10,0
+Portugal,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,3,2,1
+Portugal,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,3,2,1
+Portugal,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,3,3,0
+Portugal,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,3,3,0
+Portugal,Klebsiella pneumoniae,Meropenem,A,2009,2024,16,4,4,0
+Portugal,Klebsiella pneumoniae,Meropenem,B,2009,2024,16,4,3,1
+Portugal,Klebsiella pneumoniae,Meropenem,C,2009,2024,16,4,4,0
+Portugal,Klebsiella pneumoniae,Meropenem,D,2009,2024,16,4,4,0
+South Korea,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+South Korea,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+South Korea,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,4,4,0
+South Korea,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,4,4,0
+South Korea,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,3,3,0
+South Korea,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,3,3,0
+Spain,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Spain,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Spain,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Spain,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Spain,Escherichia coli,Meropenem,A,2007,2024,18,11,10,1
+Spain,Escherichia coli,Meropenem,B,2007,2024,18,11,11,0
+Spain,Escherichia coli,Meropenem,C,2007,2024,18,11,11,0
+Spain,Escherichia coli,Meropenem,D,2007,2024,18,11,11,0
+Spain,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,6,5,1
+Spain,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,6,5,1
+Spain,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,6,5,1
+Spain,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,6,5,1
+Spain,Klebsiella pneumoniae,Meropenem,A,2007,2024,18,8,8,0
+Spain,Klebsiella pneumoniae,Meropenem,B,2007,2024,18,8,7,1
+Spain,Klebsiella pneumoniae,Meropenem,C,2007,2024,18,8,7,1
+Spain,Klebsiella pneumoniae,Meropenem,D,2007,2024,18,8,6,2
+Switzerland,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Switzerland,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Switzerland,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Switzerland,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Taiwan,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Taiwan,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Taiwan,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Taiwan,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Taiwan,Escherichia coli,Meropenem,A,2012,2024,13,6,5,1
+Taiwan,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Taiwan,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Taiwan,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Taiwan,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,2,1,1
+Taiwan,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,2,2,0
+Taiwan,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,2,2,0
+Taiwan,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,2,2,0
+Taiwan,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,2,2,0
+Thailand,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Thailand,Escherichia coli,Meropenem,D,2012,2024,13,6,5,1
+Thailand,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,1,1,0
+Thailand,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,1,1,0
+Thailand,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,1,0,1
+Thailand,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,1,0,1
+Thailand,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,1,1,0
+Thailand,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,1,1,0
+Turkey,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Turkey,Escherichia coli,Meropenem,D,2012,2024,13,6,6,0
+Turkey,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,0,0,0
+Turkey,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,0,0,0
+United Kingdom,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+United Kingdom,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+United Kingdom,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+United Kingdom,Escherichia coli,Imipenem,D,2012,2024,13,6,6,0
+United Kingdom,Escherichia coli,Meropenem,A,2009,2024,16,9,9,0
+United Kingdom,Escherichia coli,Meropenem,B,2009,2024,16,9,9,0
+United Kingdom,Escherichia coli,Meropenem,C,2009,2024,16,9,9,0
+United Kingdom,Escherichia coli,Meropenem,D,2009,2024,16,9,8,1
+United Kingdom,Klebsiella pneumoniae,Imipenem,A,2013,2024,12,4,4,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,B,2013,2024,12,4,4,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,C,2013,2024,12,4,4,0
+United Kingdom,Klebsiella pneumoniae,Imipenem,D,2013,2024,12,4,3,1
+United Kingdom,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,6,6,0
+United Kingdom,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,6,5,1
+United Kingdom,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,6,6,0
+United Kingdom,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,6,5,1
+Venezuela,Escherichia coli,Imipenem,A,2012,2024,13,6,6,0
+Venezuela,Escherichia coli,Imipenem,B,2012,2024,13,6,6,0
+Venezuela,Escherichia coli,Imipenem,C,2012,2024,13,6,6,0
+Venezuela,Escherichia coli,Imipenem,D,2012,2024,13,6,5,1
+Venezuela,Escherichia coli,Meropenem,A,2012,2024,13,6,6,0
+Venezuela,Escherichia coli,Meropenem,B,2012,2024,13,6,6,0
+Venezuela,Escherichia coli,Meropenem,C,2012,2024,13,6,6,0
+Venezuela,Escherichia coli,Meropenem,D,2012,2024,13,6,5,1
+Venezuela,Klebsiella pneumoniae,Imipenem,A,2012,2024,13,3,2,1
+Venezuela,Klebsiella pneumoniae,Imipenem,B,2012,2024,13,3,2,1
+Venezuela,Klebsiella pneumoniae,Imipenem,C,2012,2024,13,3,2,1
+Venezuela,Klebsiella pneumoniae,Imipenem,D,2012,2024,13,3,2,1
+Venezuela,Klebsiella pneumoniae,Meropenem,A,2012,2024,13,3,2,1
+Venezuela,Klebsiella pneumoniae,Meropenem,B,2012,2024,13,3,2,1
+Venezuela,Klebsiella pneumoniae,Meropenem,C,2012,2024,13,3,3,0
+Venezuela,Klebsiella pneumoniae,Meropenem,D,2012,2024,13,3,2,1
