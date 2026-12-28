@@ -48,10 +48,24 @@ python verify_exploratory.py data.csv output
 | `output/exploratory_performance.csv` | Exploratory: milestones detected by assumed overdispersion |
 | `output/exploratory_false_alarms.csv` | Simulated false-alarm rates, all procedures |
 
-## Data
-ATLAS is available to registered users of the Vivli AMR Register
-(https://amr.vivli.org) under its terms of use; `data.csv` holds the aggregated
-MIC counts derived from it.
+## Data (not included in this release)
+This release contains code, the validation plan, logs and summary results only. The ATLAS
+surveillance data (Pfizer) are not redistributed here while the ATLAS terms of use are being
+confirmed (`validation/TERMS_CHECK.md`). Files that hold ATLAS MIC counts or country-by-year
+values (`data.csv`, `output/feature_series.csv`, `output/exploratory_series.csv`, validation
+counts and `series_values`/`series_years` tables) are therefore omitted.
+
+- **Development data (South Africa, Israel, 2012–2023):** request ATLAS from the Vivli AMR
+  Register (https://amr.vivli.org) and aggregate it to one row per pathogen, antimicrobial, year,
+  country and MIC value with columns `pathogen, antimicrobial, year, country,
+  mic_value_mg_per_L, isolate_count_absolute` (saved as `data.csv`).
+- **Validation data (32 countries):** export "MIC Distribution" reports from
+  https://atlas-surveillance.com (registration required) as described in
+  `validation/raw/COLLECTION_LOG.md`, convert them with `validation/convert_atlas_export.py`, and
+  check them against the SHA-256 checksums in that log.
+
+Cite the data as: Pfizer. ATLAS (Antimicrobial Testing Leadership and Surveillance).
+https://atlas-surveillance.com [Registration required].
 
 ## Earlier version
 The first version of this analysis (July 2025) is in the commit history (`d415d07`).
@@ -62,6 +76,11 @@ after the events. `reproduce_v1.py` reproduces the earlier draft's method.
 ## License
 MIT (see `LICENSE`).
 
-## External validation (planned, not yet run)
-`validation/External_validation_plan.md` sets out a test of the methods on ATLAS countries other than South Africa and Israel. `validation/validate_external.py` carries it out:
-`select` chooses series from isolate counts, `run` analyses downloaded MIC distributions, and `check` confirms the script reproduces the paper's results on the development data.
+## External validation (pre-specified, run once)
+`validation/External_validation_plan.md` was frozen (tag `external-validation-v1`) before any
+validation data were obtained. `validation/validate_external.py` carries it out: `select` chooses
+series from isolate counts, `run` analyses the MIC distributions, and `check` confirms the script
+reproduces the paper's results on the development data. Results of the single run (112 series,
+32 countries; neither hypothesis supported) are in `validation/results/RESULTS.md`; a repeat run
+gave byte-identical output. Collection details and deviations are in `validation/counts/` and
+`validation/raw/COLLECTION_LOG.md`.

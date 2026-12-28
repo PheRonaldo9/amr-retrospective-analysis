@@ -1,0 +1,31 @@
+{
+  "title": "Code for: Change point detection in MIC percentile time series for surveillance of carbapenem resistance in Klebsiella pneumoniae and Escherichia coli",
+  "upload_type": "software",
+  "description": "Analysis code, pre-specified external validation plan and script, collection logs and summary results for a retrospective evaluation of change point detection on carbapenem MIC distributions (ATLAS, Pfizer; Vivli AMR Register), with an external validation in 32 countries. ATLAS data are not included; see README for how to obtain them. Supported by Wellcome [227486/A/23/Z].",
+  "creators": [
+    {
+      "name": "Owino, Lilian",
+      "affiliation": "Swiss Tropical and Public Health Institute"
+    },
+    {
+      "name": "Cheruiyot, Abraham",
+      "affiliation": "University of Eldoret"
+    },
+    {
+      "name": "Awene, Pheroze",
+      "affiliation": "University of Nairobi"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "antimicrobial resistance",
+    "carbapenem resistance",
+    "change point detection",
+    "MIC distribution",
+    "Klebsiella pneumoniae",
+    "Escherichia coli",
+    "surveillance",
+    "ATLAS",
+    "Vivli"
+  ]
+}
