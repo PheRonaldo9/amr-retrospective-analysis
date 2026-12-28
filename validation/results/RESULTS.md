@@ -59,3 +59,9 @@
 
 ## Deviations
 These are recorded in `../counts/COLLECTION_LOG.md` and `../raw/COLLECTION_LOG.md`. A first attempt to start this run failed before Python started (the shell had no `time` command); no analysis ran in that attempt.
+
+## Repeat run (28 December 2026)
+A second run from a clean checkout of tag `external-validation-v1` on the same input gave byte-identical output for all 17 result tables.
+
+## Archive
+Code-only release v1.0.0 (no ATLAS data files): https://doi.org/10.5281/zenodo.25710402
