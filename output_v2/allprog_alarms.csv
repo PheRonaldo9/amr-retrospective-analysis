@@ -1,0 +1,251 @@
+country,species,drug,tier,method,alarm_year,cp_year,p,status
+Argentina,Escherichia coli,Imipenem,1,R,2018,2014,0.047619047619047616,FP
+Argentina,Escherichia coli,Imipenem,1,NWT_LR,2020,2020,0.000199990000499975,FP
+Argentina,Escherichia coli,Meropenem,1,NWT_LR,2020,2020,0.00024998750062496874,FP
+Argentina,Klebsiella pneumoniae,Imipenem,1,P75,2020,2019,0.0248,post_emergence
+Argentina,Klebsiella pneumoniae,Imipenem,1,R,2020,2019,0.0288,post_emergence
+Argentina,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2020,2019,4.999750012499375e-05,post_emergence
+Argentina,Klebsiella pneumoniae,Imipenem,1,R_LR,2020,2019,4.999750012499375e-05,post_emergence
+Argentina,Klebsiella pneumoniae,Meropenem,1,P75,2021,2019,0.0382,post_emergence
+Argentina,Klebsiella pneumoniae,Meropenem,1,R,2020,2019,0.0278,post_emergence
+Argentina,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2020,2019,4.999750012499375e-05,post_emergence
+Argentina,Klebsiella pneumoniae,Meropenem,1,R_LR,2020,2019,4.999750012499375e-05,post_emergence
+Australia,Escherichia coli,Imipenem,1,R,2018,2017,0.047619047619047616,FP
+Belgium,Escherichia coli,Imipenem,1,R,2021,2020,0.0232,unresolved
+Belgium,Klebsiella pneumoniae,Meropenem,1,P90,2016,2015,0.0222,FP
+Belgium,Klebsiella pneumoniae,Meropenem,1,R,2015,2010,0.0414,FP
+Belgium,Klebsiella pneumoniae,Meropenem,1,R,2016,2015,0.047619047619047616,FP
+Belgium,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2016,2015,0.0006999650017499125,FP
+Belgium,Klebsiella pneumoniae,Meropenem,1,R_LR,2015,2015,0.002849857507124644,FP
+Brazil,Escherichia coli,Imipenem,1,P90,2020,2019,0.03571428571428571,FP
+Brazil,Escherichia coli,Imipenem,1,R,2023,2022,0.03571428571428571,unresolved
+Brazil,Escherichia coli,Imipenem,1,NWT_LR,2022,2019,0.0050497475126243686,unresolved
+Brazil,Escherichia coli,Imipenem,1,R_LR,2022,2022,0.0013499325033748313,unresolved
+Brazil,Escherichia coli,Meropenem,1,R,2023,2022,0.0172,unresolved
+Brazil,Escherichia coli,Meropenem,1,R_LR,2022,2022,0.0030498475076246186,unresolved
+Brazil,Klebsiella pneumoniae,Imipenem,1,P75,2023,2019,0.047619047619047616,post_emergence
+Brazil,Klebsiella pneumoniae,Imipenem,1,R,2020,2019,0.03571428571428571,post_emergence
+Brazil,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2020,2019,0.00034998250087495624,post_emergence
+Brazil,Klebsiella pneumoniae,Imipenem,1,R_LR,2020,2019,0.000599970001499925,post_emergence
+Brazil,Klebsiella pneumoniae,Meropenem,1,P75,2023,2019,0.047619047619047616,post_emergence
+Brazil,Klebsiella pneumoniae,Meropenem,1,R,2021,2020,0.0278,post_emergence
+Brazil,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2021,2020,4.999750012499375e-05,post_emergence
+Brazil,Klebsiella pneumoniae,Meropenem,1,R_LR,2020,2020,0.004699765011749413,post_emergence
+Canada,Klebsiella pneumoniae,Meropenem,1,R,2021,2018,0.0372,unresolved
+Chile,Klebsiella pneumoniae,Imipenem,1,P75,2023,2021,0.0202,unresolved
+Chile,Klebsiella pneumoniae,Imipenem,1,P90,2021,2020,0.0202,unresolved
+Chile,Klebsiella pneumoniae,Imipenem,1,R,2022,2021,0.0192,unresolved
+Chile,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2021,2020,4.999750012499375e-05,unresolved
+Chile,Klebsiella pneumoniae,Imipenem,1,R_LR,2021,2021,0.00024998750062496874,unresolved
+Chile,Klebsiella pneumoniae,Meropenem,1,P75,2022,2019,0.02857142857142857,unresolved
+Chile,Klebsiella pneumoniae,Meropenem,1,P90,2023,2019,0.047619047619047616,unresolved
+Chile,Klebsiella pneumoniae,Meropenem,1,R,2023,2019,0.02857142857142857,unresolved
+Chile,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2021,2021,0.00119994000299985,unresolved
+Chile,Klebsiella pneumoniae,Meropenem,1,R_LR,2021,2021,0.0024998750062496873,unresolved
+China,Escherichia coli,Imipenem,1,R,2019,2018,0.03571428571428571,FP
+China,Escherichia coli,Meropenem,1,R,2018,2017,0.047619047619047616,FP
+China,Escherichia coli,Meropenem,1,NWT_LR,2016,2014,0.006149692515374231,FP
+China,Escherichia coli,Meropenem,1,R_LR,2018,2018,0.0030498475076246186,FP
+China,Klebsiella pneumoniae,Imipenem,1,P75,2018,2017,0.047619047619047616,post_emergence
+China,Klebsiella pneumoniae,Imipenem,1,P90,2018,2015,0.02857142857142857,post_emergence
+China,Klebsiella pneumoniae,Imipenem,1,R,2020,2015,0.0236,post_emergence
+China,Klebsiella pneumoniae,Imipenem,1,R,2021,2018,0.02857142857142857,post_emergence
+China,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2018,2018,4.999750012499375e-05,post_emergence
+China,Klebsiella pneumoniae,Imipenem,1,R_LR,2018,2018,4.999750012499375e-05,post_emergence
+China,Klebsiella pneumoniae,Meropenem,1,P75,2019,2018,0.03571428571428571,post_emergence
+China,Klebsiella pneumoniae,Meropenem,1,P90,2018,2014,0.047619047619047616,post_emergence
+China,Klebsiella pneumoniae,Meropenem,1,R,2020,2015,0.033,post_emergence
+China,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2016,2015,0.0008999550022498875,TP
+China,Klebsiella pneumoniae,Meropenem,1,R_LR,2018,2018,0.000199990000499975,post_emergence
+Colombia,Escherichia coli,Imipenem,1,P90,2021,2020,0.0268,unresolved
+Colombia,Escherichia coli,Imipenem,1,R,2021,2020,0.0274,unresolved
+Colombia,Escherichia coli,Imipenem,1,NWT_LR,2021,2020,0.0023498825058747065,unresolved
+Colombia,Escherichia coli,Meropenem,1,R,2021,2017,0.047619047619047616,unresolved
+Colombia,Klebsiella pneumoniae,Meropenem,1,P75,2014,2013,0.047619047619047616,FP
+Colombia,Klebsiella pneumoniae,Meropenem,1,P75,2021,2020,0.0162,post_emergence
+Colombia,Klebsiella pneumoniae,Meropenem,1,R,2017,2013,0.044,TP
+Czech Republic,Escherichia coli,Meropenem,1,NWT_LR,2016,2014,0.003249837508124594,FP
+France,Escherichia coli,Imipenem,1,R,2022,2021,0.0168,unresolved
+France,Escherichia coli,Imipenem,1,R_LR,2021,2021,0.0026498675066246686,unresolved
+France,Klebsiella pneumoniae,Imipenem,1,R,2022,2016,0.029,unresolved
+Germany,Escherichia coli,Imipenem,1,R,2019,2018,0.03571428571428571,FP
+Germany,Klebsiella pneumoniae,Meropenem,1,R,2022,2016,0.0484,unresolved
+Greece,Klebsiella pneumoniae,Imipenem,1,R,2022,2019,0.0298,post_emergence
+Greece,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2023,2021,0.0032998350082495873,post_emergence
+Greece,Klebsiella pneumoniae,Imipenem,1,R_LR,2023,2021,0.00279986000699965,post_emergence
+Greece,Klebsiella pneumoniae,Meropenem,1,R,2022,2019,0.0156,post_emergence
+Greece,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2023,2021,0.002449877506124694,post_emergence
+Greece,Klebsiella pneumoniae,Meropenem,1,R_LR,2023,2021,0.0031498425078746064,post_emergence
+Hungary,Klebsiella pneumoniae,Imipenem,1,P90,2020,2019,0.0322,FP
+Hungary,Klebsiella pneumoniae,Imipenem,1,R,2019,2018,0.03571428571428571,FP
+Hungary,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2019,2019,0.0058497075146242685,FP
+Hungary,Klebsiella pneumoniae,Imipenem,1,R_LR,2019,2018,0.0014499275036248187,FP
+Hungary,Klebsiella pneumoniae,Meropenem,1,P90,2020,2019,0.029,FP
+Hungary,Klebsiella pneumoniae,Meropenem,1,R,2020,2018,0.04,FP
+Hungary,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2020,2019,0.0011499425028748563,FP
+Hungary,Klebsiella pneumoniae,Meropenem,1,R_LR,2020,2018,0.0020998950052497373,FP
+Ireland,Escherichia coli,Meropenem,1,NWT_LR,2017,2017,0.0006999650017499125,FP
+Italy,Klebsiella pneumoniae,Meropenem,1,P75,2012,2010,0.02857142857142857,post_emergence
+Italy,Klebsiella pneumoniae,Meropenem,1,P90,2013,2009,0.047619047619047616,post_emergence
+Italy,Klebsiella pneumoniae,Meropenem,1,P90,2015,2011,0.047619047619047616,post_emergence
+Italy,Klebsiella pneumoniae,Meropenem,1,R,2012,2009,0.02857142857142857,post_emergence
+Italy,Klebsiella pneumoniae,Meropenem,1,R,2015,2011,0.047619047619047616,post_emergence
+Italy,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2011,2011,4.999750012499375e-05,post_emergence
+Italy,Klebsiella pneumoniae,Meropenem,1,R_LR,2010,2009,4.999750012499375e-05,TP
+Italy,Klebsiella pneumoniae,Meropenem,1,R_LR,2011,2011,4.999750012499375e-05,post_emergence
+Kuwait,Klebsiella pneumoniae,Imipenem,1,P75,2021,2020,0.0262,post_emergence
+Kuwait,Klebsiella pneumoniae,Imipenem,1,P90,2021,2020,0.0324,post_emergence
+Kuwait,Klebsiella pneumoniae,Imipenem,1,R,2021,2020,0.0298,post_emergence
+Kuwait,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2021,2021,4.999750012499375e-05,post_emergence
+Kuwait,Klebsiella pneumoniae,Imipenem,1,R_LR,2021,2021,4.999750012499375e-05,post_emergence
+Kuwait,Klebsiella pneumoniae,Meropenem,1,P75,2022,2021,0.0344,post_emergence
+Kuwait,Klebsiella pneumoniae,Meropenem,1,P90,2021,2020,0.023,post_emergence
+Kuwait,Klebsiella pneumoniae,Meropenem,1,R,2021,2020,0.0232,post_emergence
+Kuwait,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2021,2021,4.999750012499375e-05,post_emergence
+Kuwait,Klebsiella pneumoniae,Meropenem,1,R_LR,2021,2021,4.999750012499375e-05,post_emergence
+Mexico,Escherichia coli,Imipenem,1,R,2020,2019,0.0496,FP
+Mexico,Escherichia coli,Imipenem,1,NWT_LR,2020,2020,0.004199790010499475,FP
+Mexico,Escherichia coli,Imipenem,1,R_LR,2020,2020,9.99950002499875e-05,FP
+Mexico,Escherichia coli,Meropenem,1,R,2022,2014,0.03,unresolved
+Mexico,Escherichia coli,Meropenem,1,R,2023,2020,0.022,unresolved
+Mexico,Escherichia coli,Meropenem,1,R_LR,2020,2020,0.002599870006499675,FP
+Mexico,Klebsiella pneumoniae,Imipenem,1,P90,2020,2019,0.0282,FP
+Mexico,Klebsiella pneumoniae,Imipenem,1,R,2019,2015,0.04196428571428571,FP
+Mexico,Klebsiella pneumoniae,Imipenem,1,R,2022,2019,0.02857142857142857,unresolved
+Mexico,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2017,2015,0.004149792510374482,TP
+Mexico,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2020,2019,0.005499725013749313,FP
+Mexico,Klebsiella pneumoniae,Imipenem,1,R_LR,2019,2015,0.002999850007499625,FP
+Mexico,Klebsiella pneumoniae,Imipenem,1,R_LR,2021,2019,0.0026998650067496625,unresolved
+Mexico,Klebsiella pneumoniae,Meropenem,1,P90,2020,2019,0.0286,FP
+Mexico,Klebsiella pneumoniae,Meropenem,1,R,2023,2015,0.0468,unresolved
+Mexico,Klebsiella pneumoniae,Meropenem,1,R,2023,2019,0.047619047619047616,unresolved
+Mexico,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2020,2019,0.005749712514374282,FP
+Mexico,Klebsiella pneumoniae,Meropenem,1,R_LR,2021,2019,0.004949752512374382,unresolved
+Philippines,Escherichia coli,Imipenem,1,P90,2022,2020,0.0088,unresolved
+Philippines,Escherichia coli,Imipenem,1,R,2020,2019,0.0498,FP
+Philippines,Escherichia coli,Imipenem,1,R_LR,2023,2019,0.0024998750062496873,unresolved
+Philippines,Escherichia coli,Meropenem,1,R,2021,2019,0.0206,unresolved
+Philippines,Escherichia coli,Meropenem,1,R_LR,2023,2019,0.0033498325083745812,unresolved
+Philippines,Klebsiella pneumoniae,Imipenem,1,R,2018,2014,0.047619047619047616,FP
+Poland,Klebsiella pneumoniae,Imipenem,1,P75,2019,2017,0.02857142857142857,TP
+Poland,Klebsiella pneumoniae,Imipenem,1,P90,2019,2018,0.047619047619047616,TP
+Poland,Klebsiella pneumoniae,Imipenem,1,R,2019,2016,0.02857142857142857,TP
+Poland,Klebsiella pneumoniae,Imipenem,1,R,2020,2018,0.017857142857142856,TP
+Poland,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2018,2018,0.0013499325033748313,FP
+Poland,Klebsiella pneumoniae,Imipenem,1,R_LR,2018,2018,0.0030498475076246186,FP
+Poland,Klebsiella pneumoniae,Imipenem,1,R_LR,2023,2023,0.0012999350032498376,post_emergence
+Poland,Klebsiella pneumoniae,Meropenem,1,P90,2019,2018,0.047619047619047616,FP
+Poland,Klebsiella pneumoniae,Meropenem,1,R,2019,2018,0.047619047619047616,FP
+Poland,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2018,2018,0.0002999850007499625,FP
+Poland,Klebsiella pneumoniae,Meropenem,1,R_LR,2018,2018,0.0066496675166241685,FP
+Portugal,Escherichia coli,Meropenem,1,NWT_LR,2013,2013,0.000199990000499975,FP
+Portugal,Klebsiella pneumoniae,Imipenem,1,P75,2021,2019,0.01,TP
+Portugal,Klebsiella pneumoniae,Imipenem,1,P90,2020,2019,0.047619047619047616,TP
+Portugal,Klebsiella pneumoniae,Imipenem,1,R,2020,2017,0.02857142857142857,TP
+Portugal,Klebsiella pneumoniae,Imipenem,1,R,2023,2021,0.02857142857142857,post_emergence
+Portugal,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2021,2019,4.999750012499375e-05,TP
+Portugal,Klebsiella pneumoniae,Imipenem,1,R_LR,2021,2019,0.000199990000499975,TP
+Portugal,Klebsiella pneumoniae,Meropenem,1,P90,2020,2019,0.0334,TP
+Portugal,Klebsiella pneumoniae,Meropenem,1,R,2022,2019,0.0126,TP
+Portugal,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2020,2017,0.000999950002499875,TP
+Portugal,Klebsiella pneumoniae,Meropenem,1,R_LR,2021,2019,0.001399930003499825,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,P75,2019,2016,0.014285714285714285,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,P75,2020,2019,0.0298,post_emergence
+South Africa,Klebsiella pneumoniae,Imipenem,1,P90,2018,2017,0.047619047619047616,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,P90,2023,2019,0.047619047619047616,post_emergence
+South Africa,Klebsiella pneumoniae,Imipenem,1,R,2018,2015,0.02857142857142857,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,R,2019,2017,0.017857142857142856,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,R,2023,2020,0.02857142857142857,post_emergence
+South Africa,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2017,2016,0.0018499075046247689,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2020,2020,0.000199990000499975,post_emergence
+South Africa,Klebsiella pneumoniae,Imipenem,1,R_LR,2018,2017,0.002049897505124744,TP
+South Africa,Klebsiella pneumoniae,Imipenem,1,R_LR,2020,2020,0.003249837508124594,post_emergence
+South Africa,Klebsiella pneumoniae,Meropenem,1,P75,2019,2018,0.0284,TP
+South Africa,Klebsiella pneumoniae,Meropenem,1,P90,2017,2016,0.047619047619047616,TP
+South Africa,Klebsiella pneumoniae,Meropenem,1,P90,2023,2019,0.047619047619047616,post_emergence
+South Africa,Klebsiella pneumoniae,Meropenem,1,R,2018,2017,0.047619047619047616,TP
+South Africa,Klebsiella pneumoniae,Meropenem,1,R,2023,2020,0.047619047619047616,post_emergence
+South Africa,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2017,2016,0.00014999250037498125,TP
+South Africa,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2020,2018,0.000199990000499975,TP
+South Africa,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2022,2020,0.0018499075046247689,post_emergence
+South Africa,Klebsiella pneumoniae,Meropenem,1,R_LR,2018,2017,0.00119994000299985,TP
+South Africa,Klebsiella pneumoniae,Meropenem,1,R_LR,2022,2020,9.99950002499875e-05,post_emergence
+South Africa,Klebsiella pneumoniae,Meropenem,1,R_LR,2023,2022,0.002199890005499725,post_emergence
+South Korea,Klebsiella pneumoniae,Imipenem,1,R,2023,2016,0.0402,unresolved
+South Korea,Klebsiella pneumoniae,Imipenem,1,R_LR,2023,2023,0.00034998250087495624,unresolved
+South Korea,Klebsiella pneumoniae,Meropenem,1,P90,2023,2022,0.0154,unresolved
+South Korea,Klebsiella pneumoniae,Meropenem,1,R,2022,2017,0.03,TP
+South Korea,Klebsiella pneumoniae,Meropenem,1,R_LR,2023,2023,0.0006999650017499125,unresolved
+Spain,Escherichia coli,Imipenem,1,R,2021,2018,0.0378,unresolved
+Spain,Escherichia coli,Meropenem,1,NWT_LR,2012,2011,0.00034998250087495624,FP
+Spain,Klebsiella pneumoniae,Imipenem,1,P90,2018,2015,0.02857142857142857,FP
+Spain,Klebsiella pneumoniae,Imipenem,1,R,2018,2015,0.02857142857142857,FP
+Spain,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2016,2015,0.00039998000099995,FP
+Spain,Klebsiella pneumoniae,Imipenem,1,R_LR,2016,2015,0.0030498475076246186,FP
+Spain,Klebsiella pneumoniae,Meropenem,1,P90,2014,2010,0.03571428571428571,TP
+Spain,Klebsiella pneumoniae,Meropenem,1,P90,2016,2014,0.02857142857142857,FP
+Spain,Klebsiella pneumoniae,Meropenem,1,R,2016,2011,0.0436,FP
+Spain,Klebsiella pneumoniae,Meropenem,1,R,2018,2015,0.02857142857142857,FP
+Spain,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2014,2013,0.002049897505124744,TP
+Spain,Klebsiella pneumoniae,Meropenem,1,R_LR,2018,2013,0.0028998550072496373,FP
+Taiwan,Escherichia coli,Imipenem,1,R,2021,2020,0.0386,unresolved
+Taiwan,Escherichia coli,Meropenem,1,NWT_LR,2017,2015,0.00439978001099945,FP
+Taiwan,Klebsiella pneumoniae,Imipenem,1,R,2021,2020,0.0314,unresolved
+Taiwan,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2020,2018,0.0042997850107494625,FP
+Taiwan,Klebsiella pneumoniae,Imipenem,1,R_LR,2021,2020,0.0014999250037498126,unresolved
+Taiwan,Klebsiella pneumoniae,Meropenem,1,P90,2018,2016,0.02857142857142857,TP
+Taiwan,Klebsiella pneumoniae,Meropenem,1,P90,2023,2021,0.0158,unresolved
+Taiwan,Klebsiella pneumoniae,Meropenem,1,R,2018,2014,0.047619047619047616,TP
+Taiwan,Klebsiella pneumoniae,Meropenem,1,R,2021,2020,0.03571428571428571,unresolved
+Taiwan,Klebsiella pneumoniae,Meropenem,1,R_LR,2021,2020,0.002599870006499675,unresolved
+Thailand,Escherichia coli,Imipenem,1,R,2022,2015,0.033,unresolved
+Thailand,Escherichia coli,Meropenem,1,R,2020,2015,0.0444,FP
+Thailand,Klebsiella pneumoniae,Imipenem,1,P75,2018,2017,0.047619047619047616,TP
+Thailand,Klebsiella pneumoniae,Imipenem,1,P90,2018,2015,0.047619047619047616,TP
+Thailand,Klebsiella pneumoniae,Imipenem,1,R,2018,2015,0.047619047619047616,TP
+Thailand,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2018,2015,0.000599970001499925,TP
+Thailand,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2022,2021,0.0008499575021248938,post_emergence
+Thailand,Klebsiella pneumoniae,Imipenem,1,R_LR,2018,2018,0.0002999850007499625,TP
+Thailand,Klebsiella pneumoniae,Imipenem,1,R_LR,2022,2021,0.0033498325083745812,post_emergence
+Thailand,Klebsiella pneumoniae,Meropenem,1,P75,2023,2018,0.0372,post_emergence
+Thailand,Klebsiella pneumoniae,Meropenem,1,P90,2018,2017,0.047619047619047616,TP
+Thailand,Klebsiella pneumoniae,Meropenem,1,R,2018,2015,0.02857142857142857,TP
+Thailand,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2017,2015,0.00359982000899955,FP
+Thailand,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2018,2017,0.0058497075146242685,TP
+Thailand,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2022,2021,0.0026998650067496625,post_emergence
+Thailand,Klebsiella pneumoniae,Meropenem,1,R_LR,2017,2015,0.0018499075046247689,FP
+Thailand,Klebsiella pneumoniae,Meropenem,1,R_LR,2019,2018,0.005699715014249288,TP
+Turkey,Escherichia coli,Imipenem,1,P90,2022,2019,0.02857142857142857,unresolved
+Turkey,Escherichia coli,Imipenem,1,R,2022,2018,0.047619047619047616,unresolved
+Turkey,Klebsiella pneumoniae,Imipenem,1,P75,2019,2015,0.02857142857142857,post_emergence
+Turkey,Klebsiella pneumoniae,Imipenem,1,P75,2021,2017,0.047619047619047616,post_emergence
+Turkey,Klebsiella pneumoniae,Imipenem,1,P90,2018,2014,0.047619047619047616,post_emergence
+Turkey,Klebsiella pneumoniae,Imipenem,1,R,2019,2014,0.02857142857142857,post_emergence
+Turkey,Klebsiella pneumoniae,Imipenem,1,R,2020,2017,0.02857142857142857,post_emergence
+Turkey,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2017,2017,4.999750012499375e-05,post_emergence
+Turkey,Klebsiella pneumoniae,Imipenem,1,R_LR,2017,2017,4.999750012499375e-05,post_emergence
+Turkey,Klebsiella pneumoniae,Meropenem,1,P75,2019,2017,0.02857142857142857,post_emergence
+Turkey,Klebsiella pneumoniae,Meropenem,1,P90,2018,2014,0.047619047619047616,post_emergence
+Turkey,Klebsiella pneumoniae,Meropenem,1,R,2018,2014,0.02857142857142857,post_emergence
+Turkey,Klebsiella pneumoniae,Meropenem,1,R,2020,2017,0.02857142857142857,post_emergence
+Turkey,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2017,2017,4.999750012499375e-05,post_emergence
+Turkey,Klebsiella pneumoniae,Meropenem,1,R_LR,2017,2017,4.999750012499375e-05,post_emergence
+United Kingdom,Escherichia coli,Meropenem,1,R,2017,2016,0.029,FP
+United Kingdom,Klebsiella pneumoniae,Imipenem,1,R,2019,2018,0.047619047619047616,FP
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,R,2018,2014,0.047619047619047616,FP
+United Kingdom,Klebsiella pneumoniae,Meropenem,1,R_LR,2018,2018,0.0034998250087495625,FP
+Venezuela,Escherichia coli,Imipenem,1,P90,2022,2021,0.0384,unresolved
+Venezuela,Escherichia coli,Imipenem,1,R,2021,2016,0.0306,unresolved
+Venezuela,Escherichia coli,Imipenem,1,R,2022,2019,0.0084,unresolved
+Venezuela,Escherichia coli,Imipenem,1,R,2023,2022,0.03571428571428571,unresolved
+Venezuela,Escherichia coli,Imipenem,1,R_LR,2022,2022,0.0034498275086245686,unresolved
+Venezuela,Escherichia coli,Meropenem,1,R,2021,2015,0.0386,unresolved
+Venezuela,Escherichia coli,Meropenem,1,R,2023,2022,0.0276,unresolved
+Venezuela,Klebsiella pneumoniae,Imipenem,1,P90,2020,2018,0.0464,FP
+Venezuela,Klebsiella pneumoniae,Imipenem,1,R,2020,2018,0.0484,FP
+Venezuela,Klebsiella pneumoniae,Imipenem,1,NWT_LR,2020,2018,0.004599770011499425,FP
+Venezuela,Klebsiella pneumoniae,Imipenem,1,R_LR,2021,2018,0.0013499325033748313,unresolved
+Venezuela,Klebsiella pneumoniae,Meropenem,1,P90,2019,2018,0.03571428571428571,TP
+Venezuela,Klebsiella pneumoniae,Meropenem,1,R,2020,2018,0.0118,FP
+Venezuela,Klebsiella pneumoniae,Meropenem,1,NWT_LR,2021,2018,0.0011499425028748563,unresolved
+Venezuela,Klebsiella pneumoniae,Meropenem,1,R_LR,2021,2018,0.002049897505124744,unresolved

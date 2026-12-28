@@ -1,7 +1,31 @@
 # MIC-percentile change point detection as an early warning of carbapenem resistance
 
-Code for the Wellcome Open Research article (Vivli AMR Open Data Reuse Data
-Challenge). ATLAS data (Pfizer) from the Vivli AMR Register, 2012–2023:
+Code for the Wellcome Open Research article (Vivli AMR Open Data Reuse Data Challenge).
+
+## Current analysis: all countries, one source (v2)
+Everything in the article comes from the isolate-level ATLAS release
+`2025_03_11 atlas_antibiotics.xlsx` (Vivli AMR Register),
+SHA-256 `988d17c3172df5b9519fe7bf0f56e9de31d2c8d3ed4fd09ea64fb2285d294bd0`.
+The protocol, written before any resistance result was calculated, is in
+`analysis_protocol_v2.md`; it supersedes the two-country analysis and the website-based
+external validation described below.
+
+```bash
+python3 build_data.py "2025_03_11 atlas_antibiotics.xlsx" atlas_counts_main.csv  # yearly MIC counts
+python3 analysis_v2.py <counts dir> output_v2        # main, spec, boot, sim (~15 min on 8 cores)
+python3 plot_v2.py <counts dir> output_v2 figures_v2
+python3 verify_v2.py <isolate file> <counts dir> output_v2   # independent checks from the isolates
+```
+
+- Countries are tiered by data availability alone (Tier 1: 10+ consecutive years with >=30
+  isolates). Tier 1 is the main analysis: 114 series, 29 countries, 2012-2023.
+- `output_v2/performance.csv` and `paired.csv` hold the pooled results and the comparisons;
+  `tiers.csv` lists every series and its tier; `genotype.csv` relates carbapenemase genes to MIC.
+- The TEST programme is excluded from the main analysis (`programme_comparison.csv` shows why)
+  and included in the "all programmes pooled" subset.
+
+## Earlier analysis (two countries) and its external validation
+Kept for reference; superseded by the above. ATLAS data (Pfizer) from the Vivli AMR Register, 2012–2023:
 *E. coli* and *K. pneumoniae* × imipenem and meropenem × Israel and South Africa.
 
 ## Method

@@ -1,0 +1,9 @@
+Species,cat,n,tested,cp,ox48,cp%
+Escherichia coli,a WT,64694,13581,17,14,0.1
+Escherichia coli,b NWT<=1,1562,825,176,138,21.3
+Escherichia coli,c 2,105,98,53,28,54.1
+Escherichia coli,d R,904,799,709,86,88.7
+Klebsiella pneumoniae,a WT,49560,12614,56,29,0.4
+Klebsiella pneumoniae,b NWT<=1,1766,1121,407,323,36.3
+Klebsiella pneumoniae,c 2,724,709,379,249,53.5
+Klebsiella pneumoniae,d R,8218,7546,7145,2566,94.7
