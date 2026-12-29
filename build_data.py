@@ -10,10 +10,16 @@ def mic_value(s):
     v = s.str.replace(r"[<>=]", "", regex=True).astype(float)
     return v.where(~s.str.startswith(">"), 2 * v)
 
+def read_xlsx(path, cols):
+    """First sheet, needed columns and species only, one row at a time: the whole workbook does not fit in the memory of a small computer."""
+    import openpyxl
+    rows = openpyxl.load_workbook(path, read_only=True).worksheets[0].iter_rows(values_only=True)
+    head = next(rows); ix = [head.index(c) for c in cols]; sp = head.index("Species")
+    return pd.DataFrame([["" if r[i] is None else str(r[i]) for i in ix] for r in rows if r[sp] in SPECIES], columns=cols)
+
 def load(path, extra=()):
     cols = ["Study", "Species", "Country", "Year", *DRUGS, *extra]
-    r = pd.read_excel if path.endswith("xlsx") else pd.read_csv
-    d = r(path, usecols=cols, dtype=str, keep_default_na=False)
+    d = read_xlsx(path, cols) if path.endswith("xlsx") else pd.read_csv(path, usecols=cols, dtype=str, keep_default_na=False)
     d = d[d.Species.isin(SPECIES)].copy(); d["Year"] = d.Year.astype(int)
     d["Country"] = d.Country.replace({"Korea, South": "South Korea"})
     return d

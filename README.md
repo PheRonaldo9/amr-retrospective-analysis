@@ -20,7 +20,7 @@ python3 supplementary.py "2025_03_11 atlas_antibiotics.xlsx" results        # Ta
 python3 plot_v2.py counts results figures                                   # Figures 1–4
 python3 verify_v2.py "2025_03_11 atlas_antibiotics.xlsx" counts results     # independent checks from the isolates
 ```
-The files in `results` should match those in `output_v2`.
+The files in `results` should match those in `output_v2`. Each step that reads the Excel file takes a few minutes.
 
 `build_data.py` writes two files: `atlas_counts_main.csv` (without the TEST programme, used for the main analysis) and
 `atlas_counts_all.csv` (all programmes, used for the "all programmes pooled" subset). `programme_comparison.csv` shows why TEST is left out.
