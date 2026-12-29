@@ -1,91 +1,59 @@
-# MIC-percentile change point detection as an early warning of carbapenem resistance
+# MIC-percentile change-point detection as an early warning of carbapenem resistance
 
-Code for the Wellcome Open Research article (Vivli AMR Open Data Reuse Data Challenge).
+Code and results for the Wellcome Open Research article (Vivli AMR Surveillance Data Challenge).
+Main analysis: *E. coli* and *K. pneumoniae*, imipenem and meropenem, 114 series in 29 countries, 2012–2023.
 
-## Current analysis: all countries, one source (v2)
-Everything in the article comes from the isolate-level ATLAS release
-`2025_03_11 atlas_antibiotics.xlsx` (Vivli AMR Register),
-SHA-256 `988d17c3172df5b9519fe7bf0f56e9de31d2c8d3ed4fd09ea64fb2285d294bd0`.
-The protocol, written before any resistance result was calculated, is in
-`analysis_protocol_v2.md`; it supersedes the two-country analysis and the website-based
-external validation described below.
-
-```bash
-python3 build_data.py "2025_03_11 atlas_antibiotics.xlsx" atlas_counts_main.csv  # yearly MIC counts
-python3 analysis_v2.py <counts dir> output_v2        # main, spec, boot, sim (~15 min on 8 cores)
-python3 plot_v2.py <counts dir> output_v2 figures_v2
-python3 verify_v2.py <isolate file> <counts dir> output_v2   # independent checks from the isolates
-```
-
-- Countries are tiered by data availability alone (Tier 1: 10+ consecutive years with >=30
-  isolates). Tier 1 is the main analysis: 114 series, 29 countries, 2012-2023.
-- `output_v2/performance.csv` and `paired.csv` hold the pooled results and the comparisons;
-  `tiers.csv` lists every series and its tier; `genotype.csv` relates carbapenemase genes to MIC.
-- The TEST programme is excluded from the main analysis (`programme_comparison.csv` shows why)
-  and included in the "all programmes pooled" subset.
-
-## Earlier analysis (two countries) and its external validation
-Kept for reference; superseded by the above. ATLAS data (Pfizer) from the Vivli AMR Register, 2012–2023:
-*E. coli* and *K. pneumoniae* × imipenem and meropenem × Israel and South Africa.
-
-## Method
-- Yearly 75th/90th percentile MICs (primary; 95th exploratory), interpolated
-  within dilution intervals, after harmonising every year to a common reported
-  MIC range. Comparator: % resistant (CLSI R ≥ 4 mg/L).
-- PELT (`ruptures`, L2 cost, `jump=1`, min segment 2 years), penalty
-  2σ²log n from bootstrap sampling variance; upward shifts only.
-- **Prospective alarms**: each year uses only data up to that year; an alarm
-  needs a new upward change point that passes a permutation test of the shift.
-- Outcomes: first sustained crossing of 5/10/20% resistant. Sensitivity,
-  specificity, false alarms, lead time (exact 95% CIs), pooled over 8 series.
-- Robustness: bootstrap of the whole procedure (200 replicates) and a
-  96-specification grid of analysis choices.
-
-## Exploratory analysis
-Added after the primary results were known. `exploratory_ecoff.py` tracks % non-wild-type
-(MIC above the EUCAST ECOFF) with a count-based change detector, and estimates false-alarm
-rates for all procedures in simulated series with no trend.
-
-## Run
-```bash
-pip install -r requirements.txt
-python run_analysis.py data.csv output figures 200   # ~80 s
-python verify.py data.csv output                     # independent checks
-python reproduce_v1.py data.csv 5                    # earlier draft's method (ruptures default jump=5)
-```
-
-```bash
-python exploratory_ecoff.py data.csv output 200 500  # ~6 min on 12 cores
-python plot_exploratory.py output figures
-python verify_exploratory.py data.csv output
-```
-
-## Main outputs
-| File | Content |
-|---|---|
-| `output/primary_performance.csv` | Prospective sensitivity/specificity/false alarms/lead |
-| `output/primary_alarms.csv` | Every alarm, its change point and permutation p |
-| `output/paired_leads.csv` | Lead per milestone: P75, P90, P95, %R |
-| `output/bootstrap_procedure_performance.csv` | Bootstrap of the procedure |
-| `output/multiverse_performance.csv` | 96 analysis specifications |
-| `output/retrospective_change_points.csv` | Full-series change points, p, stability |
-| `output/exploratory_performance.csv` | Exploratory: milestones detected by assumed overdispersion |
-| `output/exploratory_false_alarms.csv` | Simulated false-alarm rates, all procedures |
+**Result:** percentile shifts gave no earlier warning than the percentage of resistant isolates, but raised fewer false alarms.
 
 ## Data
-ATLAS is available to registered users of the Vivli AMR Register
-(https://amr.vivli.org) under its terms of use; `data.csv` holds the aggregated
-MIC counts derived from it.
+Everything comes from one file, the isolate-level ATLAS release `2025_03_11 atlas_antibiotics.xlsx`
+(SHA-256 `988d17c3172df5b9519fe7bf0f56e9de31d2c8d3ed4fd09ea64fb2285d294bd0`).
+It is not included here. Registered users of the Vivli AMR Register (https://amr.vivli.org) can obtain it under its terms of use.
 
-## Earlier version
-The first version of this analysis (July 2025) is in the commit history (`d415d07`).
-It is superseded: its change points depended on the `ruptures` default `jump=5`,
-which allowed only 2017 or 2022 in these series, and it scored them using data from
-after the events. `reproduce_v1.py` reproduces the earlier draft's method.
+## Reproduce the results
+```bash
+pip install -r requirements.txt
+python3 build_data.py "2025_03_11 atlas_antibiotics.xlsx" counts            # yearly MIC counts
+mkdir -p results
+python3 analysis_v2.py counts results                                       # main analysis, ~15 min on 8 cores
+python3 supplementary.py "2025_03_11 atlas_antibiotics.xlsx" results        # Table 4, TEST against INFORM, post hoc result
+python3 plot_v2.py counts results figures                                   # Figures 1–4
+python3 verify_v2.py "2025_03_11 atlas_antibiotics.xlsx" counts results     # independent checks from the isolates
+```
+The files in `results` should match those in `output_v2`.
+
+`build_data.py` writes two files: `atlas_counts_main.csv` (without the TEST programme, used for the main analysis) and
+`atlas_counts_all.csv` (all programmes, used for the "all programmes pooled" subset). `programme_comparison.csv` shows why TEST is left out.
+
+## Code
+| File | Purpose |
+|---|---|
+| `build_data.py` | Isolates to yearly MIC counts |
+| `amr_ews.py` | P75, P90, %R, milestones, PELT with the permutation test, scoring |
+| `exploratory_ecoff.py` | ECOFFs and the count-based detector |
+| `analysis_v2.py` | Series, tiers, pooled results, 96 specifications, resampling, simulation |
+| `supplementary.py` | Results not produced by `analysis_v2.py` |
+| `plot_v2.py` | Figures |
+| `verify_v2.py` | Independent checks |
+| `analysis_protocol_v2.md` | Protocol, with its limits: it was not blind |
+
+## Where each result is
+| Article | File in `output_v2` |
+|---|---|
+| Table 1, Figure 1 | `tiers.csv` (Figure 1 also uses the yearly counts) |
+| Figure 2 | `yearly.csv`, `alarms.csv` |
+| Table 2, Table 3, Figure 3 | `performance.csv`, `paired.csv` |
+| Table 4 | `genotype.csv` |
+| Figure 4 | `specifications.csv` |
+| 67 milestones, 50 assessable | `milestones.csv` |
+| 11 and 13 of 37 milestones (post hoc) | `posthoc_milestones.csv` |
+| Resampling; series with no trend | `bootstrap.csv`; `simulation.csv` |
+
+`series.csv` holds the counts per series. Files starting with `allprog_` are for all programmes pooled.
+
+## Earlier versions
+This repository holds the final analysis only. An earlier two-country analysis and its external validation (run on 28 December 2026;
+neither hypothesis was supported) are superseded. They are kept in release v2.0.0, archived at https://doi.org/10.5281/zenodo.25711951.
 
 ## License
 MIT (see `LICENSE`).
-
-## External validation (planned, not yet run)
-`validation/External_validation_plan.md` sets out a test of the methods on ATLAS countries other than South Africa and Israel. `validation/validate_external.py` carries it out:
-`select` chooses series from isolate counts, `run` analyses downloaded MIC distributions, and `check` confirms the script reproduces the paper's results on the development data.
